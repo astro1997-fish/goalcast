@@ -80244,26 +80244,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4162
+    "p": 0.4162,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7307
+    "p": 0.7307,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.6047
+    "p": 0.6047,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5311
+    "p": 0.5311,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1467
+    "p": 0.1467,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261205-redarrows-asmaniemaunion": {
   "id": "20261205-redarrows-asmaniemaunion",
@@ -80283,26 +80288,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3961
+    "p": 0.3961,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7093
+    "p": 0.7093,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5955
+    "p": 0.5955,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5174
+    "p": 0.5174,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1471
+    "p": 0.1471,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261205-troyes-lyon": {
   "id": "20261205-troyes-lyon",
@@ -81787,26 +81797,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3796
+    "p": 0.3796,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6925
+    "p": 0.6925,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5929
+    "p": 0.5929,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5139
+    "p": 0.5139,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1471
+    "p": 0.1471,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261205-cdprimeirodeagosto-rajacasablanca": {
   "id": "20261205-cdprimeirodeagosto-rajacasablanca",
@@ -81826,30 +81841,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3588
+    "p": 0.3588,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.711
+    "p": 0.711,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.6622
+    "p": 0.6622,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5622
+    "p": 0.5622,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1591
+    "p": 0.1591,
+    "won": false
    },
    "SAFE": {
     "sel": "U3.5",
-    "p": 0.8376
+    "p": 0.8376,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261205-spartarotterdam-nijmegen": {
   "id": "20261205-spartarotterdam-nijmegen",
@@ -81955,26 +81976,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3946
+    "p": 0.3946,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.731
+    "p": 0.731,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5969
+    "p": 0.5969,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5122
+    "p": 0.5122,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.158
+    "p": 0.158,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261205-maghrebasdefs-alhilalomdurman": {
   "id": "20261205-maghrebasdefs-alhilalomdurman",
@@ -81994,26 +82020,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.44
+    "p": 0.44,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7287
+    "p": 0.7287,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5568
+    "p": 0.5568,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5006
+    "p": 0.5006,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1368
+    "p": 0.1368,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261205-forsittard-zwolle": {
   "id": "20261205-forsittard-zwolle",
@@ -90735,30 +90766,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3814
+    "p": 0.3814,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7251
+    "p": 0.7251,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.6254
+    "p": 0.6254,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5306
+    "p": 0.5306,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1595
+    "p": 0.1595,
+    "won": false
    },
    "SAFE": {
     "sel": "U3.5",
-    "p": 0.8096
+    "p": 0.8096,
+    "won": false
    }
   },
-  "score": null
+  "score": "4-0"
  },
  "20261210-getafe-interdescaldes": {
   "id": "20261210-getafe-interdescaldes",
@@ -92277,30 +92314,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3814
+    "p": 0.3814,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7251
+    "p": 0.7251,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.6254
+    "p": 0.6254,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5306
+    "p": 0.5306,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1595
+    "p": 0.1595,
+    "won": false
    },
    "SAFE": {
     "sel": "U3.5",
-    "p": 0.8096
+    "p": 0.8096,
+    "won": false
    }
   },
-  "score": null
+  "score": "4-0"
  },
  "20261212-preston-middlesbrough": {
   "id": "20261212-preston-middlesbrough",
