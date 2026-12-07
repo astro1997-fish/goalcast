@@ -82185,30 +82185,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.344
+    "p": 0.344,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6724
+    "p": 0.6724,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.6422
+    "p": 0.6422,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5541
+    "p": 0.5541,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1501
+    "p": 0.1501,
+    "won": false
    },
    "SAFE": {
     "sel": "U3.5",
-    "p": 0.8269
+    "p": 0.8269,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-3"
  },
  "20261206-ajax-utrecht": {
   "id": "20261206-ajax-utrecht",
@@ -88809,30 +88815,36 @@
   "tips": {
    "1X2": {
     "sel": "X",
-    "p": 0.3693
+    "p": 0.3693,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.689
+    "p": 0.689,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.6335
+    "p": 0.6335,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5222
+    "p": 0.5222,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1715
+    "p": 0.1715,
+    "won": false
    },
    "SAFE": {
     "sel": "U3.5",
-    "p": 0.8108
+    "p": 0.8108,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261206-horoya-pyramidsfc": {
   "id": "20261206-horoya-pyramidsfc",
@@ -88852,26 +88864,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4686
+    "p": 0.4686,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7331
+    "p": 0.7331,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5221
+    "p": 0.5221,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5218
+    "p": 0.5218,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1258
+    "p": 0.1258,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-3"
  },
  "20261206-wilietesc-petrodeluanda": {
   "id": "20261206-wilietesc-petrodeluanda",
@@ -88891,26 +88908,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5126
+    "p": 0.5126,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7566
+    "p": 0.7566,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5778
+    "p": 0.5778,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5608
+    "p": 0.5608,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1373
+    "p": 0.1373,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261206-askokara-alahly": {
   "id": "20261206-askokara-alahly",
@@ -88930,30 +88952,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5081
+    "p": 0.5081,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7069
+    "p": 0.7069,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5217
+    "p": 0.5217,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5233
+    "p": 0.5233,
+    "won": false
    },
    "CS": {
     "sel": "0-1",
-    "p": 0.1163
+    "p": 0.1163,
+    "won": false
    },
    "SAFE": {
     "sel": "12",
-    "p": 0.8012
+    "p": 0.8012,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-2"
  },
  "20261206-ralbamako-clubsportifsfaxien": {
   "id": "20261206-ralbamako-clubsportifsfaxien",
@@ -88973,26 +89001,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5044
+    "p": 0.5044,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7318
+    "p": 0.7318,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.525
+    "p": 0.525,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5078
+    "p": 0.5078,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1257
+    "p": 0.1257,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-4"
  },
  "20261206-fcnouadhibou-esperancesportivedetunis": {
   "id": "20261206-fcnouadhibou-esperancesportivedetunis",
@@ -89012,30 +89045,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4174
+    "p": 0.4174,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7168
+    "p": 0.7168,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.61
+    "p": 0.61,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5386
+    "p": 0.5386,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1392
+    "p": 0.1392,
+    "won": false
    },
    "SAFE": {
     "sel": "U3.5",
-    "p": 0.8071
+    "p": 0.8071,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-3"
  },
  "20261208-vikingfk-feyenoordrotterdam": {
   "id": "20261208-vikingfk-feyenoordrotterdam",
