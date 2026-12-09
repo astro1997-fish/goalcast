@@ -89522,26 +89522,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5065
+    "p": 0.5065,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7128
+    "p": 0.7128,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5606
+    "p": 0.5606,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5562
+    "p": 0.5562,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.097
+    "p": 0.097,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-2"
  },
  "20261208-villarreal-sabahfk": {
   "id": "20261208-villarreal-sabahfk",
@@ -89561,30 +89566,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.704
+    "p": 0.704,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8516
+    "p": 0.8516,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6022
+    "p": 0.6022,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5078
+    "p": 0.5078,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1177
+    "p": 0.1177,
+    "won": false
    },
    "SAFE": {
     "sel": "12",
-    "p": 0.8524
+    "p": 0.8524,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-2"
  },
  "20261208-wrexham-charlton": {
   "id": "20261208-wrexham-charlton",
@@ -89846,26 +89857,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4742
+    "p": 0.4742,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6847
+    "p": 0.6847,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5689
+    "p": 0.5689,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5721
+    "p": 0.5721,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.0984
+    "p": 0.0984,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-3"
  },
  "20261208-asroma-sportingcp": {
   "id": "20261208-asroma-sportingcp",
@@ -89885,30 +89901,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4768
+    "p": 0.4768,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6734
+    "p": 0.6734,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5898
+    "p": 0.5898,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5871
+    "p": 0.5871,
+    "won": false
    },
    "CS": {
     "sel": "2-1",
-    "p": 0.0994
+    "p": 0.0994,
+    "won": false
    },
    "SAFE": {
     "sel": "12",
-    "p": 0.8034
+    "p": 0.8034,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261208-astonvilla-parissaint-germain": {
   "id": "20261208-astonvilla-parissaint-germain",
@@ -89928,30 +89950,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5188
+    "p": 0.5188,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6617
+    "p": 0.6617,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6775
+    "p": 0.6775,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.63
+    "p": 0.63,
+    "won": true
    },
    "CS": {
     "sel": "1-2",
-    "p": 0.0937
+    "p": 0.0937,
+    "won": false
    },
    "SAFE": {
     "sel": "12",
-    "p": 0.8572
+    "p": 0.8572,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261208-barcelona-manchestercity": {
   "id": "20261208-barcelona-manchestercity",
@@ -89971,30 +89999,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5426
+    "p": 0.5426,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.727
+    "p": 0.727,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6895
+    "p": 0.6895,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6585
+    "p": 0.6585,
+    "won": true
    },
    "CS": {
     "sel": "2-1",
-    "p": 0.0947
+    "p": 0.0947,
+    "won": true
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8655
+    "p": 0.8655,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261208-bayernmunich-slaviaprague": {
   "id": "20261208-bayernmunich-slaviaprague",
@@ -90014,30 +90048,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7769
+    "p": 0.7769,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.9009
+    "p": 0.9009,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.7435
+    "p": 0.7435,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5455
+    "p": 0.5455,
+    "won": true
    },
    "CS": {
     "sel": "3-0",
-    "p": 0.0927
+    "p": 0.0927,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.9009
+    "p": 0.9009,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-5"
  },
  "20261208-manchesterunited-rbleipzig": {
   "id": "20261208-manchesterunited-rbleipzig",
@@ -90057,30 +90097,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6667
+    "p": 0.6667,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.821
+    "p": 0.821,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6832
+    "p": 0.6832,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5952
+    "p": 0.5952,
+    "won": true
    },
    "CS": {
     "sel": "2-1",
-    "p": 0.0959
+    "p": 0.0959,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8612
+    "p": 0.8612,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261208-napoli-clubbrugge": {
   "id": "20261208-napoli-clubbrugge",
@@ -90100,30 +90146,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5723
+    "p": 0.5723,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7524
+    "p": 0.7524,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.638
+    "p": 0.638,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6066
+    "p": 0.6066,
+    "won": true
    },
    "CS": {
     "sel": "2-1",
-    "p": 0.104
+    "p": 0.104,
+    "won": true
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8329
+    "p": 0.8329,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261208-westham-middlesbrough": {
   "id": "20261208-westham-middlesbrough",
@@ -100976,6 +101028,1666 @@
    "SAFE": {
     "sel": "1X",
     "p": 0.8856
+   }
+  },
+  "score": null
+ },
+ "20261218-telstar-willemii": {
+  "id": "20261218-telstar-willemii",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-18T19:00:00Z",
+  "date": "2026-12-18",
+  "div": "N1",
+  "league": "Eredivisie",
+  "home": "Telstar",
+  "away": "Willem II",
+  "probs": [
+   0.5735,
+   0.2495,
+   0.177
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5735
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.823
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5485
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5496
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1178
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.823
+   }
+  },
+  "score": null
+ },
+ "20261218-esperancesportivedetunis-petrodeluanda": {
+  "id": "20261218-esperancesportivedetunis-petrodeluanda",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185858Z",
+  "kickoff": "2026-12-18T19:00:00Z",
+  "date": "2026-12-18",
+  "div": "caf.champions",
+  "league": "CAF Champions League",
+  "home": "Esperance Sportive de Tunis",
+  "away": "Petro de Luanda",
+  "probs": [
+   0.6303,
+   0.1984,
+   0.1713
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6303
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8287
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5055
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5597
+   },
+   "CS": {
+    "sel": "1-0",
+    "p": 0.1301
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8287
+   }
+  },
+  "score": null
+ },
+ "20261218-crbelouizdad-asmaniemaunion": {
+  "id": "20261218-crbelouizdad-asmaniemaunion",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185858Z",
+  "kickoff": "2026-12-18T19:00:00Z",
+  "date": "2026-12-18",
+  "div": "caf.confed",
+  "league": "CAF Confederation Cup",
+  "home": "CR Belouizdad",
+  "away": "AS Maniema Union",
+  "probs": [
+   0.5371,
+   0.2394,
+   0.2234
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5371
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7766
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5782
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5693
+   },
+   "CS": {
+    "sel": "1-0",
+    "p": 0.143
+   }
+  },
+  "score": null
+ },
+ "20261218-westbrom-sheffieldunited": {
+  "id": "20261218-westbrom-sheffieldunited",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-18T20:00:00Z",
+  "date": "2026-12-18",
+  "div": "E1",
+  "league": "Championship",
+  "home": "West Brom",
+  "away": "Sheffield United",
+  "probs": [
+   0.5041,
+   0.2785,
+   0.2175
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5041
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7825
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5203
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5182
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1324
+   }
+  },
+  "score": null
+ },
+ "20261219-watford-bolton": {
+  "id": "20261219-watford-bolton",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T12:30:00Z",
+  "date": "2026-12-19",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Watford",
+  "away": "Bolton",
+  "probs": [
+   0.3205,
+   0.2814,
+   0.3981
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.3981
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.6795
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5271
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.529
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1339
+   }
+  },
+  "score": null
+ },
+ "20261219-millwall-charlton": {
+  "id": "20261219-millwall-charlton",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T12:30:00Z",
+  "date": "2026-12-19",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Millwall",
+  "away": "Charlton",
+  "probs": [
+   0.4599,
+   0.288,
+   0.2521
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4599
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7479
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.512
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5621
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1363
+   }
+  },
+  "score": null
+ },
+ "20261219-swansea-preston": {
+  "id": "20261219-swansea-preston",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T12:30:00Z",
+  "date": "2026-12-19",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Swansea",
+  "away": "Preston",
+  "probs": [
+   0.5987,
+   0.242,
+   0.1594
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5987
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8406
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5763
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5683
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1131
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8406
+   }
+  },
+  "score": null
+ },
+ "20261219-birmingham-westham": {
+  "id": "20261219-birmingham-westham",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T12:30:00Z",
+  "date": "2026-12-19",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Birmingham",
+  "away": "West Ham",
+  "probs": [
+   0.2591,
+   0.2689,
+   0.472
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.472
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7409
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5852
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6173
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1229
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8139
+   }
+  },
+  "score": null
+ },
+ "20261219-bristolcity-cardiff": {
+  "id": "20261219-bristolcity-cardiff",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T12:30:00Z",
+  "date": "2026-12-19",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Bristol City",
+  "away": "Cardiff",
+  "probs": [
+   0.4143,
+   0.2808,
+   0.3048
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4143
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6952
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5206
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.573
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1325
+   }
+  },
+  "score": null
+ },
+ "20261219-redarrows-singidablackstars": {
+  "id": "20261219-redarrows-singidablackstars",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185858Z",
+  "kickoff": "2026-12-19T13:00:00Z",
+  "date": "2026-12-19",
+  "div": "caf.confed",
+  "league": "CAF Confederation Cup",
+  "home": "Red Arrows",
+  "away": "Singida Black Stars",
+  "probs": [
+   0.4604,
+   0.2825,
+   0.2571
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4604
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7429
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.6465
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5973
+   },
+   "CS": {
+    "sel": "1-0",
+    "p": 0.1497
+   },
+   "SAFE": {
+    "sel": "U3.5",
+    "p": 0.8374
+   }
+  },
+  "score": null
+ },
+ "20261219-unionberlin-hoffenheim": {
+  "id": "20261219-unionberlin-hoffenheim",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T14:00:00Z",
+  "date": "2026-12-19",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Union Berlin",
+  "away": "Hoffenheim",
+  "probs": [
+   0.3363,
+   0.243,
+   0.4207
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.4207
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.6637
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6011
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6209
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1102
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8181
+   }
+  },
+  "score": null
+ },
+ "20261219-schalke04-mgladbach": {
+  "id": "20261219-schalke04-mgladbach",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T14:00:00Z",
+  "date": "2026-12-19",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Schalke 04",
+  "away": "M'gladbach",
+  "probs": [
+   0.4352,
+   0.2414,
+   0.3233
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4352
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6767
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5791
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6042
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1112
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8023
+   }
+  },
+  "score": null
+ },
+ "20261219-mainz-fckoln": {
+  "id": "20261219-mainz-fckoln",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T14:00:00Z",
+  "date": "2026-12-19",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Mainz",
+  "away": "FC Koln",
+  "probs": [
+   0.4956,
+   0.2588,
+   0.2456
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4956
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7544
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5815
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6023
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1192
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.81
+   }
+  },
+  "score": null
+ },
+ "20261219-leverkusen-einfrankfurt": {
+  "id": "20261219-leverkusen-einfrankfurt",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T14:00:00Z",
+  "date": "2026-12-19",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Leverkusen",
+  "away": "Ein Frankfurt",
+  "probs": [
+   0.6267,
+   0.2146,
+   0.1588
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6267
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8412
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6749
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6315
+   },
+   "CS": {
+    "sel": "2-1",
+    "p": 0.0946
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8666
+   }
+  },
+  "score": null
+ },
+ "20261219-rbleipzig-dortmund": {
+  "id": "20261219-rbleipzig-dortmund",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T14:00:00Z",
+  "date": "2026-12-19",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "RB Leipzig",
+  "away": "Dortmund",
+  "probs": [
+   0.4302,
+   0.2576,
+   0.3122
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4302
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6878
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6524
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6755
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1096
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8544
+   }
+  },
+  "score": null
+ },
+ "20261219-elversberg-hamburg": {
+  "id": "20261219-elversberg-hamburg",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T14:00:00Z",
+  "date": "2026-12-19",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Elversberg",
+  "away": "Hamburg",
+  "probs": [
+   0.4657,
+   0.283,
+   0.2513
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4657
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7487
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6284
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6629
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1234
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8452
+   }
+  },
+  "score": null
+ },
+ "20261219-bayernmunich-werderbremen": {
+  "id": "20261219-bayernmunich-werderbremen",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T14:00:00Z",
+  "date": "2026-12-19",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Bayern Munich",
+  "away": "Werder Bremen",
+  "probs": [
+   0.8112,
+   0.1202,
+   0.0686
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.8112
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.9314
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.732
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.543
+   },
+   "CS": {
+    "sel": "2-0",
+    "p": 0.1001
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.9314
+   }
+  },
+  "score": null
+ },
+ "20261219-augsburg-paderborn": {
+  "id": "20261219-augsburg-paderborn",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T14:00:00Z",
+  "date": "2026-12-19",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Augsburg",
+  "away": "Paderborn",
+  "probs": [
+   0.6574,
+   0.203,
+   0.1396
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6574
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8604
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6417
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5995
+   },
+   "CS": {
+    "sel": "2-1",
+    "p": 0.1081
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8604
+   }
+  },
+  "score": null
+ },
+ "20261219-freiburg-stuttgart": {
+  "id": "20261219-freiburg-stuttgart",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T14:00:00Z",
+  "date": "2026-12-19",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Freiburg",
+  "away": "Stuttgart",
+  "probs": [
+   0.4521,
+   0.2926,
+   0.2553
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4521
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7447
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5895
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6344
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1323
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8217
+   }
+  },
+  "score": null
+ },
+ "20261219-sunderland-crystalpalace": {
+  "id": "20261219-sunderland-crystalpalace",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Sunderland",
+  "away": "Crystal Palace",
+  "probs": [
+   0.3887,
+   0.2944,
+   0.3169
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3887
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6831
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5274
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5356
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.14
+   }
+  },
+  "score": null
+ },
+ "20261219-norwich-wolves": {
+  "id": "20261219-norwich-wolves",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Norwich",
+  "away": "Wolves",
+  "probs": [
+   0.3297,
+   0.3182,
+   0.3521
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.3521
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.6703
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5147
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.562
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.151
+   }
+  },
+  "score": null
+ },
+ "20261219-middlesbrough-portsmouth": {
+  "id": "20261219-middlesbrough-portsmouth",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Middlesbrough",
+  "away": "Portsmouth",
+  "probs": [
+   0.6216,
+   0.2364,
+   0.142
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6216
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.858
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5085
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5276
+   },
+   "CS": {
+    "sel": "1-0",
+    "p": 0.131
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.858
+   }
+  },
+  "score": null
+ },
+ "20261219-southampton-blackburn": {
+  "id": "20261219-southampton-blackburn",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Southampton",
+  "away": "Blackburn",
+  "probs": [
+   0.5811,
+   0.2408,
+   0.1781
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5811
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8219
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5782
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5656
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1126
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8219
+   }
+  },
+  "score": null
+ },
+ "20261219-derby-lincoln": {
+  "id": "20261219-derby-lincoln",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Derby",
+  "away": "Lincoln",
+  "probs": [
+   0.3803,
+   0.3026,
+   0.3171
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3803
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6829
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5176
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5506
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1438
+   }
+  },
+  "score": null
+ },
+ "20261219-burnley-stoke": {
+  "id": "20261219-burnley-stoke",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Burnley",
+  "away": "Stoke",
+  "probs": [
+   0.3968,
+   0.2717,
+   0.3315
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3968
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6685
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5234
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5705
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1282
+   }
+  },
+  "score": null
+ },
+ "20261219-nottmforest-everton": {
+  "id": "20261219-nottmforest-everton",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Nott'm Forest",
+  "away": "Everton",
+  "probs": [
+   0.4273,
+   0.3021,
+   0.2707
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4273
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7293
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5126
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5494
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1435
+   }
+  },
+  "score": null
+ },
+ "20261219-brentford-newcastle": {
+  "id": "20261219-brentford-newcastle",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Brentford",
+  "away": "Newcastle",
+  "probs": [
+   0.4869,
+   0.269,
+   0.2441
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4869
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7559
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5108
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5473
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1276
+   }
+  },
+  "score": null
+ },
+ "20261219-liverpool-tottenham": {
+  "id": "20261219-liverpool-tottenham",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Liverpool",
+  "away": "Tottenham",
+  "probs": [
+   0.5922,
+   0.235,
+   0.1728
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5922
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8272
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5753
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5652
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.11
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8272
+   }
+  },
+  "score": null
+ },
+ "20261219-leeds-fulham": {
+  "id": "20261219-leeds-fulham",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Leeds",
+  "away": "Fulham",
+  "probs": [
+   0.5402,
+   0.2621,
+   0.1977
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5402
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8023
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5409
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5168
+   },
+   "CS": {
+    "sel": "1-0",
+    "p": 0.13
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8023
+   }
+  },
+  "score": null
+ },
+ "20261219-chelsea-astonvilla": {
+  "id": "20261219-chelsea-astonvilla",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Chelsea",
+  "away": "Aston Villa",
+  "probs": [
+   0.4562,
+   0.265,
+   0.2789
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4562
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7211
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5565
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5927
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1234
+   }
+  },
+  "score": null
+ },
+ "20261219-brighton-ipswich": {
+  "id": "20261219-brighton-ipswich",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Brighton",
+  "away": "Ipswich",
+  "probs": [
+   0.7838,
+   0.1353,
+   0.0809
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.7838
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.9191
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6013
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5596
+   },
+   "CS": {
+    "sel": "2-0",
+    "p": 0.1385
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.9191
+   }
+  },
+  "score": null
+ },
+ "20261219-bournemouth-coventry": {
+  "id": "20261219-bournemouth-coventry",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Bournemouth",
+  "away": "Coventry",
+  "probs": [
+   0.7354,
+   0.1656,
+   0.099
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.7354
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.901
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6441
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5388
+   },
+   "CS": {
+    "sel": "2-0",
+    "p": 0.111
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.901
+   }
+  },
+  "score": null
+ },
+ "20261219-arsenal-manunited": {
+  "id": "20261219-arsenal-manunited",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Arsenal",
+  "away": "Man United",
+  "probs": [
+   0.7258,
+   0.158,
+   0.1162
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.7258
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8838
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6648
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5513
+   },
+   "CS": {
+    "sel": "2-0",
+    "p": 0.1039
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8838
+   }
+  },
+  "score": null
+ },
+ "20261219-mancity-hull": {
+  "id": "20261219-mancity-hull",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:00:00Z",
+  "date": "2026-12-19",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Man City",
+  "away": "Hull",
+  "probs": [
+   0.8123,
+   0.116,
+   0.0716
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.8123
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.9284
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6365
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5448
+   },
+   "CS": {
+    "sel": "2-0",
+    "p": 0.135
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.9284
+   }
+  },
+  "score": null
+ },
+ "20261219-excelsior-azalkmaar": {
+  "id": "20261219-excelsior-azalkmaar",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T15:30:00Z",
+  "date": "2026-12-19",
+  "div": "N1",
+  "league": "Eredivisie",
+  "home": "Excelsior",
+  "away": "AZ Alkmaar",
+  "probs": [
+   0.1742,
+   0.2131,
+   0.6127
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.6127
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.8258
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5975
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5644
+   },
+   "CS": {
+    "sel": "1-2",
+    "p": 0.0995
+   },
+   "SAFE": {
+    "sel": "X2",
+    "p": 0.8258
+   }
+  },
+  "score": null
+ },
+ "20261219-clubafricain-mcalger": {
+  "id": "20261219-clubafricain-mcalger",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185858Z",
+  "kickoff": "2026-12-19T16:00:00Z",
+  "date": "2026-12-19",
+  "div": "caf.champions",
+  "league": "CAF Champions League",
+  "home": "Club Africain",
+  "away": "MC Alger",
+  "probs": [
+   0.5375,
+   0.2531,
+   0.2095
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5375
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7905
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5848
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5721
+   },
+   "CS": {
+    "sel": "1-0",
+    "p": 0.1422
+   }
+  },
+  "score": null
+ },
+ "20261219-zamalek-youngafricans": {
+  "id": "20261219-zamalek-youngafricans",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185858Z",
+  "kickoff": "2026-12-19T16:00:00Z",
+  "date": "2026-12-19",
+  "div": "caf.champions",
+  "league": "CAF Champions League",
+  "home": "Zamalek",
+  "away": "Young Africans",
+  "probs": [
+   0.6105,
+   0.2119,
+   0.1775
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6105
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8225
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5267
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5567
+   },
+   "CS": {
+    "sel": "1-0",
+    "p": 0.138
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8225
+   }
+  },
+  "score": null
+ },
+ "20261219-cdprimeirodeagosto-askokara": {
+  "id": "20261219-cdprimeirodeagosto-askokara",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185858Z",
+  "kickoff": "2026-12-19T16:00:00Z",
+  "date": "2026-12-19",
+  "div": "caf.confed",
+  "league": "CAF Confederation Cup",
+  "home": "CD Primeiro de Agosto",
+  "away": "ASKO Kara",
+  "probs": [
+   0.6057,
+   0.2234,
+   0.1709
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6057
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8291
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5015
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5196
+   },
+   "CS": {
+    "sel": "1-0",
+    "p": 0.1258
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8291
+   }
+  },
+  "score": null
+ },
+ "20261219-durbancity-alahlitripoli": {
+  "id": "20261219-durbancity-alahlitripoli",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185858Z",
+  "kickoff": "2026-12-19T16:00:00Z",
+  "date": "2026-12-19",
+  "div": "caf.confed",
+  "league": "CAF Confederation Cup",
+  "home": "Durban City",
+  "away": "Al Ahli Tripoli",
+  "probs": [
+   0.3991,
+   0.2694,
+   0.3314
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3991
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6686
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5215
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5295
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1281
+   }
+  },
+  "score": null
+ },
+ "20261219-forsittard-spartarotterdam": {
+  "id": "20261219-forsittard-spartarotterdam",
+  "published": "2026-12-09T19:00:00Z",
+  "version": "20261209T185759Z",
+  "kickoff": "2026-12-19T17:45:00Z",
+  "date": "2026-12-19",
+  "div": "N1",
+  "league": "Eredivisie",
+  "home": "For Sittard",
+  "away": "Sparta Rotterdam",
+  "probs": [
+   0.4494,
+   0.2961,
+   0.2544
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4494
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7456
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5473
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5987
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.138
    }
   },
   "score": null
