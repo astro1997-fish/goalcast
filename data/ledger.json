@@ -93097,30 +93097,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.69
+    "p": 0.69,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.86
+    "p": 0.86,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5379
+    "p": 0.5379,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.6183
+    "p": 0.6183,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1631
+    "p": 0.1631,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.86
+    "p": 0.86,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-0"
  },
  "20261205-singidablackstars-crbelouizdad": {
   "id": "20261205-singidablackstars-crbelouizdad",
@@ -94810,30 +94816,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.69
+    "p": 0.69,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.86
+    "p": 0.86,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5379
+    "p": 0.5379,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.6183
+    "p": 0.6183,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1631
+    "p": 0.1631,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.86
+    "p": 0.86,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-0"
  },
  "20261212-zwolle-excelsior": {
   "id": "20261212-zwolle-excelsior",
