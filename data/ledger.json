@@ -93058,26 +93058,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4263
+    "p": 0.4263,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.689
+    "p": 0.689,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5256
+    "p": 0.5256,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.52
+    "p": 0.52,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.125
+    "p": 0.125,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261211-crbelouizdad-redarrows": {
   "id": "20261211-crbelouizdad-redarrows",
@@ -93195,30 +93200,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5311
+    "p": 0.5311,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8199
+    "p": 0.8199,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5436
+    "p": 0.5436,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5708
+    "p": 0.5708,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1358
+    "p": 0.1358,
+    "won": false
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.8199
+    "p": 0.8199,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-3"
  },
  "20261212-stoke-westbrom": {
   "id": "20261212-stoke-westbrom",
@@ -93238,26 +93249,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3793
+    "p": 0.3793,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6791
+    "p": 0.6791,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5265
+    "p": 0.5265,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5411
+    "p": 0.5411,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1426
+    "p": 0.1426,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261212-rennes-monaco": {
   "id": "20261212-rennes-monaco",
@@ -93277,26 +93293,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4233
+    "p": 0.4233,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7024
+    "p": 0.7024,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5426
+    "p": 0.5426,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5881
+    "p": 0.5881,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1306
+    "p": 0.1306,
+    "won": false
    }
   },
-  "score": null
+  "score": "4-2"
  },
  "20261212-parissg-parisfc": {
   "id": "20261212-parissg-parisfc",
@@ -93316,30 +93337,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7441
+    "p": 0.7441,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.9077
+    "p": 0.9077,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6714
+    "p": 0.6714,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5494
+    "p": 0.5494,
+    "won": false
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1047
+    "p": 0.1047,
+    "won": true
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.9077
+    "p": 0.9077,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261212-nice-lens": {
   "id": "20261212-nice-lens",
@@ -93359,30 +93386,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3972
+    "p": 0.3972,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6733
+    "p": 0.6733,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5767
+    "p": 0.5767,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6198
+    "p": 0.6198,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1264
+    "p": 0.1264,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8083
+    "p": 0.8083,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261212-lorient-lille": {
   "id": "20261212-lorient-lille",
@@ -93402,26 +93435,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4541
+    "p": 0.4541,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7362
+    "p": 0.7362,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5092
+    "p": 0.5092,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5579
+    "p": 0.5579,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1336
+    "p": 0.1336,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261212-lehavre-lemans": {
   "id": "20261212-lehavre-lemans",
@@ -93441,26 +93479,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3825
+    "p": 0.3825,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6844
+    "p": 0.6844,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5074
+    "p": 0.5074,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5592
+    "p": 0.5592,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1432
+    "p": 0.1432,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261212-brest-troyes": {
   "id": "20261212-brest-troyes",
@@ -93480,30 +93523,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5699
+    "p": 0.5699,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8305
+    "p": 0.8305,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5016
+    "p": 0.5016,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5094
+    "p": 0.5094,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1239
+    "p": 0.1239,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8305
+    "p": 0.8305,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261212-auxerre-toulouse": {
   "id": "20261212-auxerre-toulouse",
@@ -93523,26 +93572,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3816
+    "p": 0.3816,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.669
+    "p": 0.669,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.518
+    "p": 0.518,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5422
+    "p": 0.5422,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1366
+    "p": 0.1366,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261212-angers-strasbourg": {
   "id": "20261212-angers-strasbourg",
@@ -93562,30 +93616,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.57
+    "p": 0.57,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7941
+    "p": 0.7941,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6025
+    "p": 0.6025,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5858
+    "p": 0.5858,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1033
+    "p": 0.1033,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8197
+    "p": 0.8197,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261212-stuttgart-unionberlin": {
   "id": "20261212-stuttgart-unionberlin",
@@ -93605,30 +93665,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7264
+    "p": 0.7264,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8836
+    "p": 0.8836,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6766
+    "p": 0.6766,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5698
+    "p": 0.5698,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1003
+    "p": 0.1003,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8836
+    "p": 0.8836,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261212-dortmund-augsburg": {
   "id": "20261212-dortmund-augsburg",
@@ -93648,30 +93714,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6301
+    "p": 0.6301,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8248
+    "p": 0.8248,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6885
+    "p": 0.6885,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6443
+    "p": 0.6443,
+    "won": true
    },
    "CS": {
     "sel": "2-1",
-    "p": 0.1011
+    "p": 0.1011,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8702
+    "p": 0.8702,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-2"
  },
  "20261212-fckoln-rbleipzig": {
   "id": "20261212-fckoln-rbleipzig",
@@ -93691,30 +93763,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.6111
+    "p": 0.6111,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8127
+    "p": 0.8127,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6806
+    "p": 0.6806,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.635
+    "p": 0.635,
+    "won": true
    },
    "CS": {
     "sel": "1-2",
-    "p": 0.0935
+    "p": 0.0935,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8666
+    "p": 0.8666,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-1"
  },
  "20261212-hamburg-schalke04": {
   "id": "20261212-hamburg-schalke04",
@@ -93734,26 +93812,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4936
+    "p": 0.4936,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7685
+    "p": 0.7685,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5261
+    "p": 0.5261,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5625
+    "p": 0.5625,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1299
+    "p": 0.1299,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-3"
  },
  "20261212-hoffenheim-bayernmunich": {
   "id": "20261212-hoffenheim-bayernmunich",
@@ -93773,30 +93856,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.714
+    "p": 0.714,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8779
+    "p": 0.8779,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.7459
+    "p": 0.7459,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6404
+    "p": 0.6404,
+    "won": true
    },
    "CS": {
     "sel": "1-2",
-    "p": 0.0882
+    "p": 0.0882,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.9019
+    "p": 0.9019,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-1"
  },
  "20261212-mgladbach-einfrankfurt": {
   "id": "20261212-mgladbach-einfrankfurt",
@@ -93816,30 +93905,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4198
+    "p": 0.4198,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6829
+    "p": 0.6829,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6319
+    "p": 0.6319,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6576
+    "p": 0.6576,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1149
+    "p": 0.1149,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8427
+    "p": 0.8427,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261212-mainz-freiburg": {
   "id": "20261212-mainz-freiburg",
@@ -93859,30 +93954,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4451
+    "p": 0.4451,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7203
+    "p": 0.7203,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.626
+    "p": 0.626,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6563
+    "p": 0.6563,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1207
+    "p": 0.1207,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8419
+    "p": 0.8419,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-4"
  },
  "20261212-paderborn-elversberg": {
   "id": "20261212-paderborn-elversberg",
@@ -93902,30 +94003,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4742
+    "p": 0.4742,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7479
+    "p": 0.7479,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5729
+    "p": 0.5729,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.607
+    "p": 0.607,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1262
+    "p": 0.1262,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8066
+    "p": 0.8066,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-4"
  },
  "20261212-werderbremen-leverkusen": {
   "id": "20261212-werderbremen-leverkusen",
@@ -93945,30 +94052,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5116
+    "p": 0.5116,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7678
+    "p": 0.7678,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.7061
+    "p": 0.7061,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.7041
+    "p": 0.7041,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1016
+    "p": 0.1016,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8878
+    "p": 0.8878,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-3"
  },
  "20261212-arsenal-bournemouth": {
   "id": "20261212-arsenal-bournemouth",
@@ -93988,30 +94101,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5851
+    "p": 0.5851,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8249
+    "p": 0.8249,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5757
+    "p": 0.5757,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5655
+    "p": 0.5655,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1122
+    "p": 0.1122,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8249
+    "p": 0.8249,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-1"
  },
  "20261212-wolves-millwall": {
   "id": "20261212-wolves-millwall",
@@ -94031,30 +94150,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7068
+    "p": 0.7068,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.9044
+    "p": 0.9044,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5518
+    "p": 0.5518,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5271
+    "p": 0.5271,
+    "won": false
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1289
+    "p": 0.1289,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.9044
+    "p": 0.9044,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261212-westham-bristolcity": {
   "id": "20261212-westham-bristolcity",
@@ -94074,30 +94199,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7685
+    "p": 0.7685,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.9014
+    "p": 0.9014,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6058
+    "p": 0.6058,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5377
+    "p": 0.5377,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1331
+    "p": 0.1331,
+    "won": true
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.9014
+    "p": 0.9014,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261212-sheffieldunited-burnley": {
   "id": "20261212-sheffieldunited-burnley",
@@ -94117,26 +94248,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5487
+    "p": 0.5487,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7939
+    "p": 0.7939,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5246
+    "p": 0.5246,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5364
+    "p": 0.5364,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1163
+    "p": 0.1163,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-0"
  },
  "20261212-lincoln-norwich": {
   "id": "20261212-lincoln-norwich",
@@ -94156,26 +94292,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4896
+    "p": 0.4896,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7344
+    "p": 0.7344,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5394
+    "p": 0.5394,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5568
+    "p": 0.5568,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1156
+    "p": 0.1156,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261212-portsmouth-birmingham": {
   "id": "20261212-portsmouth-birmingham",
@@ -94195,26 +94336,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3751
+    "p": 0.3751,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6724
+    "p": 0.6724,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5222
+    "p": 0.5222,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5444
+    "p": 0.5444,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1413
+    "p": 0.1413,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261212-cardiff-southampton": {
   "id": "20261212-cardiff-southampton",
@@ -94234,30 +94380,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4914
+    "p": 0.4914,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.753
+    "p": 0.753,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.581
+    "p": 0.581,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6069
+    "p": 0.6069,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1203
+    "p": 0.1203,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.81
+    "p": 0.81,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-1"
  },
  "20261212-blackburn-derby": {
   "id": "20261212-blackburn-derby",
@@ -94277,30 +94429,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.56
+    "p": 0.56,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8067
+    "p": 0.8067,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5026
+    "p": 0.5026,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5098
+    "p": 0.5098,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1174
+    "p": 0.1174,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8067
+    "p": 0.8067,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261212-sunderland-nottmforest": {
   "id": "20261212-sunderland-nottmforest",
@@ -94320,26 +94478,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.439
+    "p": 0.439,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7138
+    "p": 0.7138,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.527
+    "p": 0.527,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5229
+    "p": 0.5229,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1307
+    "p": 0.1307,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261212-mancity-chelsea": {
   "id": "20261212-mancity-chelsea",
@@ -94359,30 +94522,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7232
+    "p": 0.7232,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8733
+    "p": 0.8733,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6356
+    "p": 0.6356,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5271
+    "p": 0.5271,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1125
+    "p": 0.1125,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8733
+    "p": 0.8733,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-3"
  },
  "20261212-liverpool-leeds": {
   "id": "20261212-liverpool-leeds",
@@ -94402,30 +94571,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5323
+    "p": 0.5323,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7851
+    "p": 0.7851,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5714
+    "p": 0.5714,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5832
+    "p": 0.5832,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1177
+    "p": 0.1177,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.803
+    "p": 0.803,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261212-ipswich-newcastle": {
   "id": "20261212-ipswich-newcastle",
@@ -94445,26 +94620,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.409
+    "p": 0.409,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6785
+    "p": 0.6785,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5227
+    "p": 0.5227,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5684
+    "p": 0.5684,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1272
+    "p": 0.1272,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-3"
  },
  "20261212-hull-tottenham": {
   "id": "20261212-hull-tottenham",
@@ -94484,26 +94664,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.504
+    "p": 0.504,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7643
+    "p": 0.7643,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5051
+    "p": 0.5051,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5325
+    "p": 0.5325,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1237
+    "p": 0.1237,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261212-fulham-brentford": {
   "id": "20261212-fulham-brentford",
@@ -94523,26 +94708,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3734
+    "p": 0.3734,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6561
+    "p": 0.6561,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5288
+    "p": 0.5288,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5298
+    "p": 0.5298,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1344
+    "p": 0.1344,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-2"
  },
  "20261212-crystalpalace-manunited": {
   "id": "20261212-crystalpalace-manunited",
@@ -94562,30 +94752,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4056
+    "p": 0.4056,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.652
+    "p": 0.652,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5758
+    "p": 0.5758,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6022
+    "p": 0.6022,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1137
+    "p": 0.1137,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.801
+    "p": 0.801,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261212-coventry-astonvilla": {
   "id": "20261212-coventry-astonvilla",
@@ -94605,30 +94801,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.492
+    "p": 0.492,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7501
+    "p": 0.7501,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5834
+    "p": 0.5834,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.607
+    "p": 0.607,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1186
+    "p": 0.1186,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8109
+    "p": 0.8109,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-6"
  },
  "20261212-brighton-everton": {
   "id": "20261212-brighton-everton",
@@ -94648,30 +94850,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6059
+    "p": 0.6059,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8395
+    "p": 0.8395,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5621
+    "p": 0.5621,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5441
+    "p": 0.5441,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1102
+    "p": 0.1102,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8395
+    "p": 0.8395,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261212-charlton-swansea": {
   "id": "20261212-charlton-swansea",
@@ -94691,26 +94899,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3696
+    "p": 0.3696,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6329
+    "p": 0.6329,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5092
+    "p": 0.5092,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5541
+    "p": 0.5541,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1248
+    "p": 0.1248,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261212-utrecht-forsittard": {
   "id": "20261212-utrecht-forsittard",
@@ -94730,30 +94943,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5179
+    "p": 0.5179,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7736
+    "p": 0.7736,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5896
+    "p": 0.5896,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6035
+    "p": 0.6035,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1175
+    "p": 0.1175,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8158
+    "p": 0.8158,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261212-heerenveen-goaheadeagles": {
   "id": "20261212-heerenveen-goaheadeagles",
@@ -94773,30 +94992,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.534
+    "p": 0.534,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7973
+    "p": 0.7973,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6393
+    "p": 0.6393,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6518
+    "p": 0.6518,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.115
+    "p": 0.115,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8503
+    "p": 0.8503,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-0"
  },
  "20261212-crbelouizdad-redarrows": {
   "id": "20261212-crbelouizdad-redarrows",
@@ -94865,26 +95090,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4362
+    "p": 0.4362,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.722
+    "p": 0.722,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.524
+    "p": 0.524,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5726
+    "p": 0.5726,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1348
+    "p": 0.1348,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-2"
  },
  "20261213-psveindhoven-telstar": {
   "id": "20261213-psveindhoven-telstar",
@@ -94904,30 +95134,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.8027
+    "p": 0.8027,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.9435
+    "p": 0.9435,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.7814
+    "p": 0.7814,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6057
+    "p": 0.6057,
+    "won": true
    },
    "CS": {
     "sel": "3-0",
-    "p": 0.0833
+    "p": 0.0833,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.9435
+    "p": 0.9435,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-1"
  },
  "20261213-willemii-denhaag": {
   "id": "20261213-willemii-denhaag",
@@ -94947,26 +95183,31 @@
   "tips": {
    "1X2": {
     "sel": "X",
-    "p": 0.3832
+    "p": 0.3832,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7508
+    "p": 0.7508,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5189
+    "p": 0.5189,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6267
+    "p": 0.6267,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1782
+    "p": 0.1782,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261213-groningen-feyenoord": {
   "id": "20261213-groningen-feyenoord",
@@ -94986,30 +95227,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5413
+    "p": 0.5413,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7969
+    "p": 0.7969,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6631
+    "p": 0.6631,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6677
+    "p": 0.6677,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1086
+    "p": 0.1086,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8635
+    "p": 0.8635,
+    "won": true
    }
   },
-  "score": null
+  "score": "6-5"
  },
  "20261213-udinese-frosinone": {
   "id": "20261213-udinese-frosinone",
@@ -95029,26 +95276,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3699
+    "p": 0.3699,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6574
+    "p": 0.6574,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5221
+    "p": 0.5221,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5785
+    "p": 0.5785,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1354
+    "p": 0.1354,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-3"
  },
  "20261213-elche-sevilla": {
   "id": "20261213-elche-sevilla",
@@ -95068,26 +95320,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3525
+    "p": 0.3525,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6478
+    "p": 0.6478,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5106
+    "p": 0.5106,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.573
+    "p": 0.573,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1395
+    "p": 0.1395,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261213-espanol-celta": {
   "id": "20261213-espanol-celta",
@@ -95107,26 +95364,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.356
+    "p": 0.356,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6477
+    "p": 0.6477,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5415
+    "p": 0.5415,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5233
+    "p": 0.5233,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1387
+    "p": 0.1387,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261213-lacoruna-athbilbao": {
   "id": "20261213-lacoruna-athbilbao",
@@ -95146,26 +95408,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4594
+    "p": 0.4594,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7132
+    "p": 0.7132,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5376
+    "p": 0.5376,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5668
+    "p": 0.5668,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1196
+    "p": 0.1196,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261213-villarreal-vallecano": {
   "id": "20261213-villarreal-vallecano",
@@ -95185,26 +95452,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5212
+    "p": 0.5212,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7941
+    "p": 0.7941,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5246
+    "p": 0.5246,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5552
+    "p": 0.5552,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1291
+    "p": 0.1291,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261213-levante-alaves": {
   "id": "20261213-levante-alaves",
@@ -95224,26 +95496,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3798
+    "p": 0.3798,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6633
+    "p": 0.6633,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5135
+    "p": 0.5135,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5436
+    "p": 0.5436,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1348
+    "p": 0.1348,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-3"
  },
  "20261213-malaga-barcelona": {
   "id": "20261213-malaga-barcelona",
@@ -95263,30 +95540,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.804
+    "p": 0.804,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.9113
+    "p": 0.9113,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.7378
+    "p": 0.7378,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5511
+    "p": 0.5511,
+    "won": false
    },
    "CS": {
     "sel": "0-2",
-    "p": 0.098
+    "p": 0.098,
+    "won": false
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.9113
+    "p": 0.9113,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-6"
  },
  "20261213-realmadrid-osasuna": {
   "id": "20261213-realmadrid-osasuna",
@@ -95306,30 +95589,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.8753
+    "p": 0.8753,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.95
+    "p": 0.95,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6833
+    "p": 0.6833,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5769
+    "p": 0.5769,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1376
+    "p": 0.1376,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.95
+    "p": 0.95,
+    "won": true
    }
   },
-  "score": null
+  "score": "5-0"
  },
  "20261213-sociedad-getafe": {
   "id": "20261213-sociedad-getafe",
@@ -95349,26 +95638,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5432
+    "p": 0.5432,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7998
+    "p": 0.7998,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5108
+    "p": 0.5108,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.531
+    "p": 0.531,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1219
+    "p": 0.1219,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261213-betis-santander": {
   "id": "20261213-betis-santander",
@@ -95388,30 +95682,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.626
+    "p": 0.626,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8724
+    "p": 0.8724,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.633
+    "p": 0.633,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6085
+    "p": 0.6085,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.111
+    "p": 0.111,
+    "won": true
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8724
+    "p": 0.8724,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261213-parma-fiorentina": {
   "id": "20261213-parma-fiorentina",
@@ -95431,26 +95731,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3934
+    "p": 0.3934,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7477
+    "p": 0.7477,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5194
+    "p": 0.5194,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6047
+    "p": 0.6047,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1659
+    "p": 0.1659,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261213-napoli-milan": {
   "id": "20261213-napoli-milan",
@@ -95470,26 +95775,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4811
+    "p": 0.4811,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7591
+    "p": 0.7591,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5455
+    "p": 0.5455,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5855
+    "p": 0.5855,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1301
+    "p": 0.1301,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261213-lecce-sassuolo": {
   "id": "20261213-lecce-sassuolo",
@@ -95509,26 +95819,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4743
+    "p": 0.4743,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7272
+    "p": 0.7272,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5008
+    "p": 0.5008,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5329
+    "p": 0.5329,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1202
+    "p": 0.1202,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261213-lazio-roma": {
   "id": "20261213-lazio-roma",
@@ -95548,30 +95863,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3769
+    "p": 0.3769,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6728
+    "p": 0.6728,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5686
+    "p": 0.5686,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6242
+    "p": 0.6242,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1356
+    "p": 0.1356,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8067
+    "p": 0.8067,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261213-juventus-monza": {
   "id": "20261213-juventus-monza",
@@ -95591,30 +95912,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7064
+    "p": 0.7064,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8748
+    "p": 0.8748,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.594
+    "p": 0.594,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5019
+    "p": 0.5019,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1194
+    "p": 0.1194,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8748
+    "p": 0.8748,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261213-inter-torino": {
   "id": "20261213-inter-torino",
@@ -95634,30 +95961,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.8402
+    "p": 0.8402,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.9503
+    "p": 0.9503,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6743
+    "p": 0.6743,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5529
+    "p": 0.5529,
+    "won": false
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.129
+    "p": 0.129,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.9503
+    "p": 0.9503,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-3"
  },
  "20261213-como-bologna": {
   "id": "20261213-como-bologna",
@@ -95677,30 +96010,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5635
+    "p": 0.5635,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8141
+    "p": 0.8141,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5253
+    "p": 0.5253,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5345
+    "p": 0.5345,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1189
+    "p": 0.1189,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8141
+    "p": 0.8141,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261213-cagliari-venezia": {
   "id": "20261213-cagliari-venezia",
@@ -95720,26 +96059,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4343
+    "p": 0.4343,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7108
+    "p": 0.7108,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5301
+    "p": 0.5301,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5198
+    "p": 0.5198,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1315
+    "p": 0.1315,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261213-atalanta-genoa": {
   "id": "20261213-atalanta-genoa",
@@ -95759,30 +96103,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6071
+    "p": 0.6071,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8334
+    "p": 0.8334,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6007
+    "p": 0.6007,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5754
+    "p": 0.5754,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1048
+    "p": 0.1048,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8334
+    "p": 0.8334,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-0"
  },
  "20261213-athmadrid-valencia": {
   "id": "20261213-athmadrid-valencia",
@@ -95802,30 +96152,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7282
+    "p": 0.7282,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8798
+    "p": 0.8798,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5993
+    "p": 0.5993,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5178
+    "p": 0.5178,
+    "won": false
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1244
+    "p": 0.1244,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8798
+    "p": 0.8798,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261213-guimaraes-alverca": {
   "id": "20261213-guimaraes-alverca",
@@ -95845,26 +96201,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4504
+    "p": 0.4504,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7198
+    "p": 0.7198,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5212
+    "p": 0.5212,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5245
+    "p": 0.5245,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1281
+    "p": 0.1281,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261213-gilvicente-splisbon": {
   "id": "20261213-gilvicente-splisbon",
@@ -95884,30 +96245,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.6333
+    "p": 0.6333,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8265
+    "p": 0.8265,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.602
+    "p": 0.602,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.561
+    "p": 0.561,
+    "won": false
    },
    "CS": {
     "sel": "1-2",
-    "p": 0.1064
+    "p": 0.1064,
+    "won": false
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.8265
+    "p": 0.8265,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-4"
  },
  "20261213-moreirense-famalicao": {
   "id": "20261213-moreirense-famalicao",
@@ -95927,26 +96294,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.382
+    "p": 0.382,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6754
+    "p": 0.6754,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5396
+    "p": 0.5396,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5257
+    "p": 0.5257,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1395
+    "p": 0.1395,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261213-maritimo-rioave": {
   "id": "20261213-maritimo-rioave",
@@ -95966,26 +96338,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3616
+    "p": 0.3616,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.649
+    "p": 0.649,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.555
+    "p": 0.555,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.508
+    "p": 0.508,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1363
+    "p": 0.1363,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261213-estoril-santaclara": {
   "id": "20261213-estoril-santaclara",
@@ -96005,26 +96382,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4423
+    "p": 0.4423,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6658
+    "p": 0.6658,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5078
+    "p": 0.5078,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5293
+    "p": 0.5293,
+    "won": false
    },
    "CS": {
     "sel": "0-1",
-    "p": 0.1073
+    "p": 0.1073,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261213-casapia-nacional": {
   "id": "20261213-casapia-nacional",
@@ -96044,26 +96426,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3773
+    "p": 0.3773,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6525
+    "p": 0.6525,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5567
+    "p": 0.5567,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5008
+    "p": 0.5008,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1304
+    "p": 0.1304,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261213-benfica-spbraga": {
   "id": "20261213-benfica-spbraga",
@@ -96083,30 +96470,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6623
+    "p": 0.6623,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8574
+    "p": 0.8574,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5636
+    "p": 0.5636,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5044
+    "p": 0.5044,
+    "won": false
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1163
+    "p": 0.1163,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8574
+    "p": 0.8574,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-2"
  },
  "20261213-academicoviseu-arouca": {
   "id": "20261213-academicoviseu-arouca",
@@ -96126,26 +96519,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3985
+    "p": 0.3985,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6861
+    "p": 0.6861,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.52
+    "p": 0.52,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5405
+    "p": 0.5405,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1367
+    "p": 0.1367,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261213-porto-estrela": {
   "id": "20261213-porto-estrela",
@@ -96165,30 +96563,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.8803
+    "p": 0.8803,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.9743
+    "p": 0.9743,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6762
+    "p": 0.6762,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.6142
+    "p": 0.6142,
+    "won": false
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1405
+    "p": 0.1405,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.9743
+    "p": 0.9743,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-2"
  },
  "20261213-azalkmaar-nijmegen": {
   "id": "20261213-azalkmaar-nijmegen",
@@ -96208,30 +96612,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.466
+    "p": 0.466,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.754
+    "p": 0.754,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6003
+    "p": 0.6003,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6355
+    "p": 0.6355,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1296
+    "p": 0.1296,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8286
+    "p": 0.8286,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261213-ajax-cambuur": {
   "id": "20261213-ajax-cambuur",
@@ -96251,30 +96661,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6811
+    "p": 0.6811,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8873
+    "p": 0.8873,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.7041
+    "p": 0.7041,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6338
+    "p": 0.6338,
+    "won": true
    },
    "CS": {
     "sel": "2-1",
-    "p": 0.0922
+    "p": 0.0922,
+    "won": true
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8873
+    "p": 0.8873,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261213-lyon-marseille": {
   "id": "20261213-lyon-marseille",
@@ -96294,30 +96710,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4613
+    "p": 0.4613,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7214
+    "p": 0.7214,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5783
+    "p": 0.5783,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.608
+    "p": 0.608,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1196
+    "p": 0.1196,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8069
+    "p": 0.8069,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261205-konyaspor-gaziantep": {
   "id": "20261205-konyaspor-gaziantep",
@@ -100604,36 +101026,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5991
+    "p": 0.5991,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8342
+    "p": 0.8342,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5531
+    "p": 0.5531,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5378
+    "p": 0.5378,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1112
+    "p": 0.1112,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8342
+    "p": 0.8342,
+    "won": true
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.4469,
     "odds": 2.49,
-    "edge": 0.1129
+    "edge": 0.1129,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261217-panathinaikos-brightonhovealbion": {
   "id": "20261217-panathinaikos-brightonhovealbion",
@@ -104859,32 +105288,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4433
+    "p": 0.4433,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6988
+    "p": 0.6988,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5183
+    "p": 0.5183,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5527
+    "p": 0.5527,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.121
+    "p": 0.121,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.4433,
     "odds": 2.74,
-    "edge": 0.2146
+    "edge": 0.2146,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261212-braunschweig-karlsruhe": {
   "id": "20261212-braunschweig-karlsruhe",
@@ -104904,32 +105339,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.432
+    "p": 0.432,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7051
+    "p": 0.7051,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5263
+    "p": 0.5263,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5718
+    "p": 0.5718,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1288
+    "p": 0.1288,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.4737,
     "odds": 2.26,
-    "edge": 0.0707
+    "edge": 0.0707,
+    "won": false
    }
   },
-  "score": null
+  "score": "4-2"
  },
  "20261212-hertha-darmstadt": {
   "id": "20261212-hertha-darmstadt",
@@ -104949,36 +105390,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7318
+    "p": 0.7318,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8987
+    "p": 0.8987,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.622
+    "p": 0.622,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5151
+    "p": 0.5151,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.117
+    "p": 0.117,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8987
+    "p": 0.8987,
+    "won": true
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.378,
     "odds": 2.87,
-    "edge": 0.0849
+    "edge": 0.0849,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261212-holsteinkiel-hannover": {
   "id": "20261212-holsteinkiel-hannover",
@@ -104998,32 +105446,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4049
+    "p": 0.4049,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7013
+    "p": 0.7013,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5063
+    "p": 0.5063,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5563
+    "p": 0.5563,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1407
+    "p": 0.1407,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5063,
     "odds": 2.13,
-    "edge": 0.0784
+    "edge": 0.0784,
+    "won": false
    }
   },
-  "score": null
+  "score": "4-0"
  },
  "20261212-qpr-watford": {
   "id": "20261212-qpr-watford",
@@ -105043,36 +105497,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5495
+    "p": 0.5495,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8114
+    "p": 0.8114,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5073
+    "p": 0.5073,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5062
+    "p": 0.5062,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1246
+    "p": 0.1246,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8114
+    "p": 0.8114,
+    "won": true
    },
    "VALUE": {
     "sel": "X",
     "p": 0.262,
     "odds": 4.26,
-    "edge": 0.116
+    "edge": 0.116,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-2"
  },
  "20261212-burton-reading": {
   "id": "20261212-burton-reading",
@@ -105092,32 +105553,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.389
+    "p": 0.389,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6867
+    "p": 0.6867,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5278
+    "p": 0.5278,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5374
+    "p": 0.5374,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1416
+    "p": 0.1416,
+    "won": false
    },
    "VALUE": {
     "sel": "1",
     "p": 0.3133,
     "odds": 4.65,
-    "edge": 0.4569
+    "edge": 0.4569,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-5"
  },
  "20261212-stevenage-stockport": {
   "id": "20261212-stevenage-stockport",
@@ -105137,26 +105604,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4865
+    "p": 0.4865,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7663
+    "p": 0.7663,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5183
+    "p": 0.5183,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5256
+    "p": 0.5256,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1331
+    "p": 0.1331,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261212-chesterfield-grimsby": {
   "id": "20261212-chesterfield-grimsby",
@@ -105176,32 +105648,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3959
+    "p": 0.3959,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.684
+    "p": 0.684,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5135
+    "p": 0.5135,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5458
+    "p": 0.5458,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1369
+    "p": 0.1369,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.316,
     "odds": 3.64,
-    "edge": 0.1502
+    "edge": 0.1502,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261212-tranmere-york": {
   "id": "20261212-tranmere-york",
@@ -105221,32 +105699,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4368
+    "p": 0.4368,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7174
+    "p": 0.7174,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5179
+    "p": 0.5179,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5671
+    "p": 0.5671,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1326
+    "p": 0.1326,
+    "won": false
    },
    "VALUE": {
     "sel": "1",
     "p": 0.4368,
     "odds": 2.51,
-    "edge": 0.0964
+    "edge": 0.0964,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-1"
  },
  "20261212-alanyaspor-samsunspor": {
   "id": "20261212-alanyaspor-samsunspor",
@@ -105266,26 +105750,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4369
+    "p": 0.4369,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7166
+    "p": 0.7166,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5162
+    "p": 0.5162,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5358
+    "p": 0.5358,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.133
+    "p": 0.133,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261212-leganes-ceuta": {
   "id": "20261212-leganes-ceuta",
@@ -105305,32 +105794,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4573
+    "p": 0.4573,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7464
+    "p": 0.7464,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5481
+    "p": 0.5481,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5084
+    "p": 0.5084,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1372
+    "p": 0.1372,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5481,
     "odds": 1.98,
-    "edge": 0.0853
+    "edge": 0.0853,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-3"
  },
  "20261212-paufc-stetienne": {
   "id": "20261212-paufc-stetienne",
@@ -105350,32 +105845,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4962
+    "p": 0.4962,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7402
+    "p": 0.7402,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5369
+    "p": 0.5369,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5088
+    "p": 0.5088,
+    "won": false
    },
    "CS": {
     "sel": "0-1",
-    "p": 0.127
+    "p": 0.127,
+    "won": false
    },
    "VALUE": {
     "sel": "1",
     "p": 0.2598,
     "odds": 4.09,
-    "edge": 0.0627
+    "edge": 0.0627,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-3"
  },
  "20261212-redstar-grenoble": {
   "id": "20261212-redstar-grenoble",
@@ -105395,32 +105896,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5012
+    "p": 0.5012,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7739
+    "p": 0.7739,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5152
+    "p": 0.5152,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5205
+    "p": 0.5205,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1297
+    "p": 0.1297,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.2261,
     "odds": 5.01,
-    "edge": 0.1325
+    "edge": 0.1325,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261212-levante-alaves": {
   "id": "20261212-levante-alaves",
@@ -105440,26 +105947,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3833
+    "p": 0.3833,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6699
+    "p": 0.6699,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5095
+    "p": 0.5095,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5661
+    "p": 0.5661,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1356
+    "p": 0.1356,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-3"
  },
  "20261212-cagliari-venezia": {
   "id": "20261212-cagliari-venezia",
@@ -105479,26 +105991,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3739
+    "p": 0.3739,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6625
+    "p": 0.6625,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5277
+    "p": 0.5277,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5343
+    "p": 0.5343,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1373
+    "p": 0.1373,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261212-juvestabia-padova": {
   "id": "20261212-juvestabia-padova",
@@ -105518,26 +106035,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5063
+    "p": 0.5063,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7638
+    "p": 0.7638,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5144
+    "p": 0.5144,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5429
+    "p": 0.5429,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1222
+    "p": 0.1222,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261212-mantova-benevento": {
   "id": "20261212-mantova-benevento",
@@ -105557,32 +106079,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5509
+    "p": 0.5509,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7951
+    "p": 0.7951,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5391
+    "p": 0.5391,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.55
+    "p": 0.55,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1155
+    "p": 0.1155,
+    "won": true
    },
    "VALUE": {
     "sel": "1",
     "p": 0.5509,
     "odds": 2.1,
-    "edge": 0.1568
+    "edge": 0.1568,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261212-pisa-ascoli": {
   "id": "20261212-pisa-ascoli",
@@ -105602,32 +106130,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4446
+    "p": 0.4446,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7286
+    "p": 0.7286,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.53
+    "p": 0.53,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5767
+    "p": 0.5767,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1337
+    "p": 0.1337,
+    "won": true
    },
    "VALUE": {
     "sel": "2",
     "p": 0.2714,
     "odds": 3.89,
-    "edge": 0.0556
+    "edge": 0.0556,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261212-kilmarnock-dundee": {
   "id": "20261212-kilmarnock-dundee",
@@ -105647,26 +106181,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.502
+    "p": 0.502,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7511
+    "p": 0.7511,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.56
+    "p": 0.56,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5795
+    "p": 0.5795,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1164
+    "p": 0.1164,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-1"
  },
  "20261212-peterboro-barnsley": {
   "id": "20261212-peterboro-barnsley",
@@ -105686,32 +106225,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4148
+    "p": 0.4148,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6941
+    "p": 0.6941,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5254
+    "p": 0.5254,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5279
+    "p": 0.5279,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1328
+    "p": 0.1328,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5254,
     "odds": 2.62,
-    "edge": 0.3766
+    "edge": 0.3766,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261212-barnet-northampton": {
   "id": "20261212-barnet-northampton",
@@ -105731,30 +106276,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6057
+    "p": 0.6057,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8389
+    "p": 0.8389,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5059
+    "p": 0.5059,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5063
+    "p": 0.5063,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1249
+    "p": 0.1249,
+    "won": true
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8389
+    "p": 0.8389,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261212-bristolrvs-accrington": {
   "id": "20261212-bristolrvs-accrington",
@@ -105774,26 +106325,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4563
+    "p": 0.4563,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7283
+    "p": 0.7283,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5353
+    "p": 0.5353,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5125
+    "p": 0.5125,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1293
+    "p": 0.1293,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-2"
  },
  "20261212-cheltenham-crewe": {
   "id": "20261212-cheltenham-crewe",
@@ -105813,32 +106369,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3852
+    "p": 0.3852,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6663
+    "p": 0.6663,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5451
+    "p": 0.5451,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5132
+    "p": 0.5132,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1335
+    "p": 0.1335,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5451,
     "odds": 2.02,
-    "edge": 0.1012
+    "edge": 0.1012,
+    "won": false
    }
   },
-  "score": null
+  "score": "4-2"
  },
  "20261212-crawleytown-newportcounty": {
   "id": "20261212-crawleytown-newportcounty",
@@ -105858,32 +106420,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3694
+    "p": 0.3694,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.684
+    "p": 0.684,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5183
+    "p": 0.5183,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5569
+    "p": 0.5569,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1494
+    "p": 0.1494,
+    "won": false
    },
    "VALUE": {
     "sel": "X",
     "p": 0.3146,
     "odds": 3.46,
-    "edge": 0.0886
+    "edge": 0.0886,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261212-exeter-rochdale": {
   "id": "20261212-exeter-rochdale",
@@ -105903,36 +106471,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6065
+    "p": 0.6065,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8369
+    "p": 0.8369,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5074
+    "p": 0.5074,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5065
+    "p": 0.5065,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1248
+    "p": 0.1248,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8369
+    "p": 0.8369,
+    "won": true
    },
    "VALUE": {
     "sel": "1",
     "p": 0.6065,
     "odds": 1.91,
-    "edge": 0.1584
+    "edge": 0.1584,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-2"
  },
  "20261212-oldham-gillingham": {
   "id": "20261212-oldham-gillingham",
@@ -105952,32 +106527,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3971
+    "p": 0.3971,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7068
+    "p": 0.7068,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5602
+    "p": 0.5602,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5147
+    "p": 0.5147,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.147
+    "p": 0.147,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.2932,
     "odds": 3.94,
-    "edge": 0.1553
+    "edge": 0.1553,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-1"
  },
  "20261212-rotherham-walsall": {
   "id": "20261212-rotherham-walsall",
@@ -105997,32 +106578,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3529
+    "p": 0.3529,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6513
+    "p": 0.6513,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.509
+    "p": 0.509,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5569
+    "p": 0.5569,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1416
+    "p": 0.1416,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.509,
     "odds": 2.1,
-    "edge": 0.0688
+    "edge": 0.0688,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-2"
  },
  "20261212-salford-colchester": {
   "id": "20261212-salford-colchester",
@@ -106042,26 +106629,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.529
+    "p": 0.529,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7861
+    "p": 0.7861,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5161
+    "p": 0.5161,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.538
+    "p": 0.538,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1221
+    "p": 0.1221,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261212-oxford-blackpool": {
   "id": "20261212-oxford-blackpool",
@@ -106081,36 +106673,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7033
+    "p": 0.7033,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8724
+    "p": 0.8724,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6184
+    "p": 0.6184,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5295
+    "p": 0.5295,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1118
+    "p": 0.1118,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8724
+    "p": 0.8724,
+    "won": true
    },
    "VALUE": {
     "sel": "1",
     "p": 0.7033,
     "odds": 1.54,
-    "edge": 0.083
+    "edge": 0.083,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-1"
  },
  "20261212-kalamata-panetolikos": {
   "id": "20261212-kalamata-panetolikos",
@@ -106130,26 +106729,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4631
+    "p": 0.4631,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7604
+    "p": 0.7604,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5697
+    "p": 0.5697,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5089
+    "p": 0.5089,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1404
+    "p": 0.1404,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261212-dundeeunited-stmirren": {
   "id": "20261212-dundeeunited-stmirren",
@@ -106169,30 +106773,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5997
+    "p": 0.5997,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8246
+    "p": 0.8246,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6356
+    "p": 0.6356,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6186
+    "p": 0.6186,
+    "won": false
    },
    "CS": {
     "sel": "2-1",
-    "p": 0.1036
+    "p": 0.1036,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8423
+    "p": 0.8423,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-2"
  },
  "20261212-falkirk-aberdeen": {
   "id": "20261212-falkirk-aberdeen",
@@ -106212,36 +106822,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5385
+    "p": 0.5385,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7941
+    "p": 0.7941,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5922
+    "p": 0.5922,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6078
+    "p": 0.6078,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.117
+    "p": 0.117,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8178
+    "p": 0.8178,
+    "won": false
    },
    "VALUE": {
     "sel": "1",
     "p": 0.5385,
     "odds": 2.34,
-    "edge": 0.26
+    "edge": 0.26,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261212-fleetwoodtown-swindon": {
   "id": "20261212-fleetwoodtown-swindon",
@@ -106261,32 +106878,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.51
+    "p": 0.51,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7833
+    "p": 0.7833,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5825
+    "p": 0.5825,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.545
+    "p": 0.545,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1389
+    "p": 0.1389,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5825,
     "odds": 2.1,
-    "edge": 0.2233
+    "edge": 0.2233,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261212-nottscounty-plymouth": {
   "id": "20261212-nottscounty-plymouth",
@@ -106306,32 +106929,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3792
+    "p": 0.3792,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6554
+    "p": 0.6554,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5455
+    "p": 0.5455,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5104
+    "p": 0.5104,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1312
+    "p": 0.1312,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5455,
     "odds": 1.99,
-    "edge": 0.0855
+    "edge": 0.0855,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261212-shrewsbury-portvale": {
   "id": "20261212-shrewsbury-portvale",
@@ -106351,32 +106980,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4524
+    "p": 0.4524,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6934
+    "p": 0.6934,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.504
+    "p": 0.504,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5328
+    "p": 0.5328,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1145
+    "p": 0.1145,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.4524,
     "odds": 2.45,
-    "edge": 0.1083
+    "edge": 0.1083,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-3"
  },
  "20261212-mansfield-wycombe": {
   "id": "20261212-mansfield-wycombe",
@@ -106396,32 +107031,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4283
+    "p": 0.4283,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7203
+    "p": 0.7203,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5371
+    "p": 0.5371,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5247
+    "p": 0.5247,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1389
+    "p": 0.1389,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5371,
     "odds": 2.2,
-    "edge": 0.1815
+    "edge": 0.1815,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261212-kortrijk-lommelsk": {
   "id": "20261212-kortrijk-lommelsk",
@@ -106441,32 +107082,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3891
+    "p": 0.3891,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6485
+    "p": 0.6485,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.539
+    "p": 0.539,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5782
+    "p": 0.5782,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1218
+    "p": 0.1218,
+    "won": true
    },
    "VALUE": {
     "sel": "2",
     "p": 0.3891,
     "odds": 3.01,
-    "edge": 0.171
+    "edge": 0.171,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261212-miltonkeynesdons-cambridge": {
   "id": "20261212-miltonkeynesdons-cambridge",
@@ -106486,26 +107133,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5168
+    "p": 0.5168,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7678
+    "p": 0.7678,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5187
+    "p": 0.5187,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5397
+    "p": 0.5397,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1191
+    "p": 0.1191,
+    "won": false
    }
   },
-  "score": null
+  "score": "4-1"
  },
  "20261212-bradford-afcwimbledon": {
   "id": "20261212-bradford-afcwimbledon",
@@ -106525,36 +107177,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5753
+    "p": 0.5753,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8203
+    "p": 0.8203,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5018
+    "p": 0.5018,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5054
+    "p": 0.5054,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1242
+    "p": 0.1242,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8203
+    "p": 0.8203,
+    "won": true
    },
    "VALUE": {
     "sel": "2",
     "p": 0.1797,
     "odds": 6.52,
-    "edge": 0.1717
+    "edge": 0.1717,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261212-doncaster-bromley": {
   "id": "20261212-doncaster-bromley",
@@ -106574,32 +107233,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5197
+    "p": 0.5197,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7738
+    "p": 0.7738,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5087
+    "p": 0.5087,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5332
+    "p": 0.5332,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1207
+    "p": 0.1207,
+    "won": true
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.4913,
     "odds": 2.25,
-    "edge": 0.1054
+    "edge": 0.1054,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261212-huddersfield-leytonorient": {
   "id": "20261212-huddersfield-leytonorient",
@@ -106619,36 +107284,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5831
+    "p": 0.5831,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8231
+    "p": 0.8231,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.546
+    "p": 0.546,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5396
+    "p": 0.5396,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1136
+    "p": 0.1136,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8231
+    "p": 0.8231,
+    "won": true
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.454,
     "odds": 2.47,
-    "edge": 0.1215
+    "edge": 0.1215,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261212-luton-wigan": {
   "id": "20261212-luton-wigan",
@@ -106668,30 +107340,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6201
+    "p": 0.6201,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8421
+    "p": 0.8421,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5693
+    "p": 0.5693,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.539
+    "p": 0.539,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1048
+    "p": 0.1048,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8421
+    "p": 0.8421,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-3"
  },
  "20261212-villarreal-vallecano": {
   "id": "20261212-villarreal-vallecano",
@@ -106711,36 +107389,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5297
+    "p": 0.5297,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8048
+    "p": 0.8048,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5335
+    "p": 0.5335,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5625
+    "p": 0.5625,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1298
+    "p": 0.1298,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8048
+    "p": 0.8048,
+    "won": true
    },
    "VALUE": {
     "sel": "X",
     "p": 0.275,
     "odds": 4.16,
-    "edge": 0.1442
+    "edge": 0.1442,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261212-cadiz-sabadell": {
   "id": "20261212-cadiz-sabadell",
@@ -106760,26 +107445,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3844
+    "p": 0.3844,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6685
+    "p": 0.6685,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5324
+    "p": 0.5324,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.527
+    "p": 0.527,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1351
+    "p": 0.1351,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261212-estoril-santaclara": {
   "id": "20261212-estoril-santaclara",
@@ -106799,26 +107489,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4097
+    "p": 0.4097,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6616
+    "p": 0.6616,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5153
+    "p": 0.5153,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5519
+    "p": 0.5519,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1194
+    "p": 0.1194,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261212-iraklis-aris": {
   "id": "20261212-iraklis-aris",
@@ -106838,32 +107533,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3905
+    "p": 0.3905,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6703
+    "p": 0.6703,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.55
+    "p": 0.55,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5088
+    "p": 0.5088,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1328
+    "p": 0.1328,
+    "won": false
    },
    "VALUE": {
     "sel": "1",
     "p": 0.3297,
     "odds": 3.31,
-    "edge": 0.0912
+    "edge": 0.0912,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261212-eyupspor-galatasaray": {
   "id": "20261212-eyupspor-galatasaray",
@@ -106883,36 +107584,43 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.7348
+    "p": 0.7348,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8731
+    "p": 0.8731,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6656
+    "p": 0.6656,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5342
+    "p": 0.5342,
+    "won": false
    },
    "CS": {
     "sel": "0-2",
-    "p": 0.1071
+    "p": 0.1071,
+    "won": false
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.8731
+    "p": 0.8731,
+    "won": true
    },
    "VALUE": {
     "sel": "1",
     "p": 0.1269,
     "odds": 14.22,
-    "edge": 0.8052
+    "edge": 0.8052,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-4"
  },
  "20261212-cesena-palermo": {
   "id": "20261212-cesena-palermo",
@@ -106932,30 +107640,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4881
+    "p": 0.4881,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7574
+    "p": 0.7574,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5727
+    "p": 0.5727,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6021
+    "p": 0.6021,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1244
+    "p": 0.1244,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.806
+    "p": 0.806,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261212-levadeiakos-asterastripolis": {
   "id": "20261212-levadeiakos-asterastripolis",
@@ -106975,26 +107689,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4838
+    "p": 0.4838,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7765
+    "p": 0.7765,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5961
+    "p": 0.5961,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5456
+    "p": 0.5456,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.136
+    "p": 0.136,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261212-lecce-sassuolo": {
   "id": "20261212-lecce-sassuolo",
@@ -107014,32 +107733,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4621
+    "p": 0.4621,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.74
+    "p": 0.74,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5232
+    "p": 0.5232,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5245
+    "p": 0.5245,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1322
+    "p": 0.1322,
+    "won": false
    },
    "VALUE": {
     "sel": "1",
     "p": 0.4621,
     "odds": 2.55,
-    "edge": 0.1784
+    "edge": 0.1784,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261212-raallalouviere-antwerp": {
   "id": "20261212-raallalouviere-antwerp",
@@ -107059,26 +107784,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4239
+    "p": 0.4239,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6906
+    "p": 0.6906,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5006
+    "p": 0.5006,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5457
+    "p": 0.5457,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1266
+    "p": 0.1266,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261212-malaga-barcelona": {
   "id": "20261212-malaga-barcelona",
@@ -107098,36 +107828,43 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.7968
+    "p": 0.7968,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.9037
+    "p": 0.9037,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.7382
+    "p": 0.7382,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5557
+    "p": 0.5557,
+    "won": false
    },
    "CS": {
     "sel": "0-2",
-    "p": 0.0967
+    "p": 0.0967,
+    "won": false
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.9037
+    "p": 0.9037,
+    "won": true
    },
    "VALUE": {
     "sel": "1",
     "p": 0.0963,
     "odds": 16.94,
-    "edge": 0.6314
+    "edge": 0.6314,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-6"
  },
  "20261212-oviedo-sociedadb": {
   "id": "20261212-oviedo-sociedadb",
@@ -107147,26 +107884,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4825
+    "p": 0.4825,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7659
+    "p": 0.7659,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5024
+    "p": 0.5024,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5477
+    "p": 0.5477,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1345
+    "p": 0.1345,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261212-maritimo-rioave": {
   "id": "20261212-maritimo-rioave",
@@ -107186,32 +107928,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3946
+    "p": 0.3946,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6837
+    "p": 0.6837,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.56
+    "p": 0.56,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5031
+    "p": 0.5031,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.137
+    "p": 0.137,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.3163,
     "odds": 3.43,
-    "edge": 0.0848
+    "edge": 0.0848,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261212-sampdoria-vicenza": {
   "id": "20261212-sampdoria-vicenza",
@@ -107231,26 +107979,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5012
+    "p": 0.5012,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7719
+    "p": 0.7719,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5116
+    "p": 0.5116,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5243
+    "p": 0.5243,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1287
+    "p": 0.1287,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261212-metz-reims": {
   "id": "20261212-metz-reims",
@@ -107270,32 +108023,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3594
+    "p": 0.3594,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6684
+    "p": 0.6684,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5026
+    "p": 0.5026,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5734
+    "p": 0.5734,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1462
+    "p": 0.1462,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.4974,
     "odds": 2.14,
-    "edge": 0.0644
+    "edge": 0.0644,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261212-dresden-cottbus": {
   "id": "20261212-dresden-cottbus",
@@ -107315,32 +108074,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.412
+    "p": 0.412,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6987
+    "p": 0.6987,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5224
+    "p": 0.5224,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5771
+    "p": 0.5771,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1351
+    "p": 0.1351,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.4776,
     "odds": 2.66,
-    "edge": 0.2703
+    "edge": 0.2703,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-0"
  },
  "20261212-beveren-cerclebrugge": {
   "id": "20261212-beveren-cerclebrugge",
@@ -107360,26 +108125,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4142
+    "p": 0.4142,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7112
+    "p": 0.7112,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.512
+    "p": 0.512,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.571
+    "p": 0.571,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1404
+    "p": 0.1404,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-0"
  },
  "20261212-waregem-standard": {
   "id": "20261212-waregem-standard",
@@ -107399,26 +108169,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3644
+    "p": 0.3644,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6407
+    "p": 0.6407,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5537
+    "p": 0.5537,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6009
+    "p": 0.6009,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1284
+    "p": 0.1284,
+    "won": false
    }
   },
-  "score": null
+  "score": "4-2"
  },
  "20261212-como-bologna": {
   "id": "20261212-como-bologna",
@@ -107438,36 +108213,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5476
+    "p": 0.5476,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8032
+    "p": 0.8032,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5158
+    "p": 0.5158,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5365
+    "p": 0.5365,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1213
+    "p": 0.1213,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8032
+    "p": 0.8032,
+    "won": true
    },
    "VALUE": {
     "sel": "2",
     "p": 0.1968,
     "odds": 5.54,
-    "edge": 0.0904
+    "edge": 0.0904,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261212-betis-santander": {
   "id": "20261212-betis-santander",
@@ -107487,36 +108269,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6751
+    "p": 0.6751,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8656
+    "p": 0.8656,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6664
+    "p": 0.6664,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5927
+    "p": 0.5927,
+    "won": true
    },
    "CS": {
     "sel": "2-1",
-    "p": 0.0962
+    "p": 0.0962,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8656
+    "p": 0.8656,
+    "won": true
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.3336,
     "odds": 3.64,
-    "edge": 0.2142
+    "edge": 0.2142,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261212-laspalmas-celtab": {
   "id": "20261212-laspalmas-celtab",
@@ -107536,30 +108325,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5651
+    "p": 0.5651,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8108
+    "p": 0.8108,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5485
+    "p": 0.5485,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5477
+    "p": 0.5477,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1161
+    "p": 0.1161,
+    "won": true
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8108
+    "p": 0.8108,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261212-gilvicente-splisbon": {
   "id": "20261212-gilvicente-splisbon",
@@ -107579,30 +108374,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.632
+    "p": 0.632,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8363
+    "p": 0.8363,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5783
+    "p": 0.5783,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5437
+    "p": 0.5437,
+    "won": false
    },
    "CS": {
     "sel": "0-1",
-    "p": 0.1063
+    "p": 0.1063,
+    "won": false
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.8363
+    "p": 0.8363,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-4"
  },
  "20261213-kocaelispor-genclerbirligi": {
   "id": "20261213-kocaelispor-genclerbirligi",
@@ -107622,30 +108423,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5677
+    "p": 0.5677,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8167
+    "p": 0.8167,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5016
+    "p": 0.5016,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5105
+    "p": 0.5105,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1201
+    "p": 0.1201,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8167
+    "p": 0.8167,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261213-anderlecht-charleroi": {
   "id": "20261213-anderlecht-charleroi",
@@ -107665,32 +108472,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.412
+    "p": 0.412,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6974
+    "p": 0.6974,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5441
+    "p": 0.5441,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5934
+    "p": 0.5934,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1333
+    "p": 0.1333,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.3026,
     "odds": 3.99,
-    "edge": 0.2076
+    "edge": 0.2076,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-0"
  },
  "20261213-bochum-heidenheim": {
   "id": "20261213-bochum-heidenheim",
@@ -107710,36 +108523,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4404
+    "p": 0.4404,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7383
+    "p": 0.7383,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5822
+    "p": 0.5822,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6332
+    "p": 0.6332,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1352
+    "p": 0.1352,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8174
+    "p": 0.8174,
+    "won": true
    },
    "VALUE": {
     "sel": "X",
     "p": 0.2979,
     "odds": 3.66,
-    "edge": 0.0903
+    "edge": 0.0903,
+    "won": false
    }
   },
-  "score": null
+  "score": "4-2"
  },
  "20261213-greutherfurth-wolfsburg": {
   "id": "20261213-greutherfurth-wolfsburg",
@@ -107759,32 +108579,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5124
+    "p": 0.5124,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7338
+    "p": 0.7338,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5789
+    "p": 0.5789,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5798
+    "p": 0.5798,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1029
+    "p": 0.1029,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.4211,
     "odds": 2.57,
-    "edge": 0.0822
+    "edge": 0.0822,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-2"
  },
  "20261213-osnabruck-stpauli": {
   "id": "20261213-osnabruck-stpauli",
@@ -107804,26 +108630,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5117
+    "p": 0.5117,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7408
+    "p": 0.7408,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5731
+    "p": 0.5731,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5796
+    "p": 0.5796,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1067
+    "p": 0.1067,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261213-eibar-spgijon": {
   "id": "20261213-eibar-spgijon",
@@ -107843,26 +108674,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5132
+    "p": 0.5132,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7775
+    "p": 0.7775,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5111
+    "p": 0.5111,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5417
+    "p": 0.5417,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1254
+    "p": 0.1254,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261213-goztep-konyaspor": {
   "id": "20261213-goztep-konyaspor",
@@ -107882,26 +108718,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.512
+    "p": 0.512,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7778
+    "p": 0.7778,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5006
+    "p": 0.5006,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5275
+    "p": 0.5275,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1264
+    "p": 0.1264,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-1"
  },
  "20261213-rizespor-buyuksehyr": {
   "id": "20261213-rizespor-buyuksehyr",
@@ -107921,36 +108762,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3645
+    "p": 0.3645,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6438
+    "p": 0.6438,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5751
+    "p": 0.5751,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6212
+    "p": 0.6212,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1279
+    "p": 0.1279,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8075
+    "p": 0.8075,
+    "won": true
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.4249,
     "odds": 2.67,
-    "edge": 0.1345
+    "edge": 0.1345,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261213-sudtirol-verona": {
   "id": "20261213-sudtirol-verona",
@@ -107970,32 +108818,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3857
+    "p": 0.3857,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6911
+    "p": 0.6911,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5424
+    "p": 0.5424,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5286
+    "p": 0.5286,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1453
+    "p": 0.1453,
+    "won": false
    },
    "VALUE": {
     "sel": "1",
     "p": 0.3089,
     "odds": 3.68,
-    "edge": 0.1366
+    "edge": 0.1366,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261213-cremonese-carrarese": {
   "id": "20261213-cremonese-carrarese",
@@ -108015,26 +108869,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4228
+    "p": 0.4228,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7406
+    "p": 0.7406,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5184
+    "p": 0.5184,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5525
+    "p": 0.5525,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.151
+    "p": 0.151,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261213-virtusentella-arezzo": {
   "id": "20261213-virtusentella-arezzo",
@@ -108054,32 +108913,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4138
+    "p": 0.4138,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6949
+    "p": 0.6949,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5447
+    "p": 0.5447,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5132
+    "p": 0.5132,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1335
+    "p": 0.1335,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.3051,
     "odds": 3.97,
-    "edge": 0.2113
+    "edge": 0.2113,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261213-lincoln-norwich": {
   "id": "20261213-lincoln-norwich",
@@ -108099,26 +108964,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4371
+    "p": 0.4371,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7113
+    "p": 0.7113,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5292
+    "p": 0.5292,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5713
+    "p": 0.5713,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1292
+    "p": 0.1292,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261213-arsenal-bournemouth": {
   "id": "20261213-arsenal-bournemouth",
@@ -108138,36 +109008,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.612
+    "p": 0.612,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8299
+    "p": 0.8299,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6039
+    "p": 0.6039,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5734
+    "p": 0.5734,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1009
+    "p": 0.1009,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8299
+    "p": 0.8299,
+    "won": true
    },
    "VALUE": {
     "sel": "O2.5",
     "p": 0.6039,
     "odds": 1.75,
-    "edge": 0.0568
+    "edge": 0.0568,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-1"
  },
  "20261213-brighton-everton": {
   "id": "20261213-brighton-everton",
@@ -108187,36 +109064,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6306
+    "p": 0.6306,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.863
+    "p": 0.863,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5508
+    "p": 0.5508,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5196
+    "p": 0.5196,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1103
+    "p": 0.1103,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.863
+    "p": 0.863,
+    "won": true
    },
    "VALUE": {
     "sel": "1",
     "p": 0.6306,
     "odds": 1.69,
-    "edge": 0.0656
+    "edge": 0.0656,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261213-lorient-lille": {
   "id": "20261213-lorient-lille",
@@ -108236,32 +109120,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4857
+    "p": 0.4857,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7624
+    "p": 0.7624,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5229
+    "p": 0.5229,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5619
+    "p": 0.5619,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1308
+    "p": 0.1308,
+    "won": false
    },
    "VALUE": {
     "sel": "O2.5",
     "p": 0.5229,
     "odds": 2.29,
-    "edge": 0.1974
+    "edge": 0.1974,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261213-sunderland-nottmforest": {
   "id": "20261213-sunderland-nottmforest",
@@ -108281,32 +109171,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4184
+    "p": 0.4184,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7183
+    "p": 0.7183,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5329
+    "p": 0.5329,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5323
+    "p": 0.5323,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1427
+    "p": 0.1427,
+    "won": false
    },
    "VALUE": {
     "sel": "O2.5",
     "p": 0.4671,
     "odds": 2.32,
-    "edge": 0.0837
+    "edge": 0.0837,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261213-mainz-freiburg": {
   "id": "20261213-mainz-freiburg",
@@ -108326,36 +109222,43 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4318
+    "p": 0.4318,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7105
+    "p": 0.7105,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6143
+    "p": 0.6143,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6502
+    "p": 0.6502,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1235
+    "p": 0.1235,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8347
+    "p": 0.8347,
+    "won": true
    },
    "VALUE": {
     "sel": "2",
     "p": 0.4318,
     "odds": 2.81,
-    "edge": 0.2134
+    "edge": 0.2134,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-4"
  },
  "20261213-clubbrugge-westerlo": {
   "id": "20261213-clubbrugge-westerlo",
@@ -108375,36 +109278,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.8443
+    "p": 0.8443,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.941
+    "p": 0.941,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.7223
+    "p": 0.7223,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5057
+    "p": 0.5057,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1124
+    "p": 0.1124,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.941
+    "p": 0.941,
+    "won": true
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.2777,
     "odds": 4.28,
-    "edge": 0.1883
+    "edge": 0.1883,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261213-atromitos-olympiakos": {
   "id": "20261213-atromitos-olympiakos",
@@ -108424,30 +109334,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.7256
+    "p": 0.7256,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8902
+    "p": 0.8902,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5504
+    "p": 0.5504,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5533
+    "p": 0.5533,
+    "won": false
    },
    "CS": {
     "sel": "0-2",
-    "p": 0.1363
+    "p": 0.1363,
+    "won": false
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.8902
+    "p": 0.8902,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261213-hearts-motherwell": {
   "id": "20261213-hearts-motherwell",
@@ -108467,36 +109383,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7541
+    "p": 0.7541,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8938
+    "p": 0.8938,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.668
+    "p": 0.668,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.531
+    "p": 0.531,
+    "won": false
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1098
+    "p": 0.1098,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8938
+    "p": 0.8938,
+    "won": true
    },
    "VALUE": {
     "sel": "1",
     "p": 0.7541,
     "odds": 1.52,
-    "edge": 0.1462
+    "edge": 0.1462,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-0"
  },
  "20261213-granada-girona": {
   "id": "20261213-granada-girona",
@@ -108516,26 +109439,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3689
+    "p": 0.3689,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6429
+    "p": 0.6429,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5137
+    "p": 0.5137,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5639
+    "p": 0.5639,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1296
+    "p": 0.1296,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261213-fenerbahce-trabzonspor": {
   "id": "20261213-fenerbahce-trabzonspor",
@@ -108555,36 +109483,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4982
+    "p": 0.4982,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7712
+    "p": 0.7712,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5897
+    "p": 0.5897,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6173
+    "p": 0.6173,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1246
+    "p": 0.1246,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8189
+    "p": 0.8189,
+    "won": true
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.4103,
     "odds": 2.74,
-    "edge": 0.1242
+    "edge": 0.1242,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-1"
  },
  "20261213-rennes-monaco": {
   "id": "20261213-rennes-monaco",
@@ -108604,32 +109539,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4661
+    "p": 0.4661,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7258
+    "p": 0.7258,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5544
+    "p": 0.5544,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5844
+    "p": 0.5844,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1213
+    "p": 0.1213,
+    "won": false
    },
    "VALUE": {
     "sel": "1",
     "p": 0.4661,
     "odds": 2.35,
-    "edge": 0.0953
+    "edge": 0.0953,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-2"
  },
  "20261213-avellino-empoli": {
   "id": "20261213-avellino-empoli",
@@ -108649,30 +109590,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5887
+    "p": 0.5887,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8279
+    "p": 0.8279,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5243
+    "p": 0.5243,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5155
+    "p": 0.5155,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1137
+    "p": 0.1137,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8279
+    "p": 0.8279,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-3"
  },
  "20261213-hoffenheim-bayernmunich": {
   "id": "20261213-hoffenheim-bayernmunich",
@@ -108692,36 +109639,43 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.6989
+    "p": 0.6989,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8653
+    "p": 0.8653,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.7501
+    "p": 0.7501,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6483
+    "p": 0.6483,
+    "won": true
    },
    "CS": {
     "sel": "1-2",
-    "p": 0.0853
+    "p": 0.0853,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.9039
+    "p": 0.9039,
+    "won": true
    },
    "VALUE": {
     "sel": "2",
     "p": 0.6989,
     "odds": 1.74,
-    "edge": 0.2161
+    "edge": 0.2161,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-1"
  },
  "20261213-coventry-astonvilla": {
   "id": "20261213-coventry-astonvilla",
@@ -108741,30 +109695,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5103
+    "p": 0.5103,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7625
+    "p": 0.7625,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6199
+    "p": 0.6199,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.634
+    "p": 0.634,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1125
+    "p": 0.1125,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8346
+    "p": 0.8346,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-6"
  },
  "20261213-aek-volosnfc": {
   "id": "20261213-aek-volosnfc",
@@ -108784,30 +109744,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.8657
+    "p": 0.8657,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.9649
+    "p": 0.9649,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6636
+    "p": 0.6636,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.6072
+    "p": 0.6072,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1411
+    "p": 0.1411,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.9649
+    "p": 0.9649,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-0"
  },
  "20261213-mechelen-stgilloise": {
   "id": "20261213-mechelen-stgilloise",
@@ -108827,36 +109793,43 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.7616
+    "p": 0.7616,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.903
+    "p": 0.903,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6721
+    "p": 0.6721,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5348
+    "p": 0.5348,
+    "won": false
    },
    "CS": {
     "sel": "0-2",
-    "p": 0.1097
+    "p": 0.1097,
+    "won": false
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.903
+    "p": 0.903,
+    "won": true
    },
    "VALUE": {
     "sel": "2",
     "p": 0.7616,
     "odds": 1.4,
-    "edge": 0.0662
+    "edge": 0.0662,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-4"
  },
  "20261213-paok-panathinaikos": {
   "id": "20261213-paok-panathinaikos",
@@ -108876,32 +109849,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3759
+    "p": 0.3759,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6919
+    "p": 0.6919,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5226
+    "p": 0.5226,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5535
+    "p": 0.5535,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1501
+    "p": 0.1501,
+    "won": false
    },
    "VALUE": {
     "sel": "X",
     "p": 0.316,
     "odds": 3.33,
-    "edge": 0.0522
+    "edge": 0.0522,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261213-cordoba-castellon": {
   "id": "20261213-cordoba-castellon",
@@ -108921,32 +109900,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4034
+    "p": 0.4034,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7122
+    "p": 0.7122,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5413
+    "p": 0.5413,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5311
+    "p": 0.5311,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1468
+    "p": 0.1468,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5413,
     "odds": 2.48,
-    "edge": 0.3425
+    "edge": 0.3425,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-4"
  },
  "20261213-mallorca-burgos": {
   "id": "20261213-mallorca-burgos",
@@ -108966,32 +109951,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4703
+    "p": 0.4703,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7623
+    "p": 0.7623,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5118
+    "p": 0.5118,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5415
+    "p": 0.5415,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1388
+    "p": 0.1388,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.2377,
     "odds": 4.83,
-    "edge": 0.148
+    "edge": 0.148,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261213-gent-sttruiden": {
   "id": "20261213-gent-sttruiden",
@@ -109011,26 +110002,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4025
+    "p": 0.4025,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6904
+    "p": 0.6904,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5452
+    "p": 0.5452,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5976
+    "p": 0.5976,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1343
+    "p": 0.1343,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261213-werderbremen-leverkusen": {
   "id": "20261213-werderbremen-leverkusen",
@@ -109050,30 +110046,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5454
+    "p": 0.5454,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7768
+    "p": 0.7768,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.727
+    "p": 0.727,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.7053
+    "p": 0.7053,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.0898
+    "p": 0.0898,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8961
+    "p": 0.8961,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-3"
  },
  "20261213-modena-catanzaro": {
   "id": "20261213-modena-catanzaro",
@@ -109093,36 +110095,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5436
+    "p": 0.5436,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8195
+    "p": 0.8195,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5031
+    "p": 0.5031,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5264
+    "p": 0.5264,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1312
+    "p": 0.1312,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8195
+    "p": 0.8195,
+    "won": true
    },
    "VALUE": {
     "sel": "X",
     "p": 0.276,
     "odds": 4.22,
-    "edge": 0.1646
+    "edge": 0.1646,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261213-crystalpalace-manunited": {
   "id": "20261213-crystalpalace-manunited",
@@ -109142,32 +110151,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4428
+    "p": 0.4428,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.688
+    "p": 0.688,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5666
+    "p": 0.5666,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5903
+    "p": 0.5903,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.114
+    "p": 0.114,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.4334,
     "odds": 2.47,
-    "edge": 0.0704
+    "edge": 0.0704,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261213-valladolid-tenerife": {
   "id": "20261213-valladolid-tenerife",
@@ -109187,32 +110202,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4011
+    "p": 0.4011,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7004
+    "p": 0.7004,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5051
+    "p": 0.5051,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5667
+    "p": 0.5667,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1417
+    "p": 0.1417,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.2996,
     "odds": 4.05,
-    "edge": 0.2133
+    "edge": 0.2133,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261214-kifisia-oficrete": {
   "id": "20261214-kifisia-oficrete",
@@ -109232,26 +110253,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4086
+    "p": 0.4086,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6813
+    "p": 0.6813,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5273
+    "p": 0.5273,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5242
+    "p": 0.5242,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1297
+    "p": 0.1297,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261214-gaziantep-besiktas": {
   "id": "20261214-gaziantep-besiktas",
@@ -109271,30 +110297,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.6153
+    "p": 0.6153,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8101
+    "p": 0.8101,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6024
+    "p": 0.6024,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5512
+    "p": 0.5512,
+    "won": true
    },
    "CS": {
     "sel": "0-2",
-    "p": 0.0973
+    "p": 0.0973,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8154
+    "p": 0.8154,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-3"
  },
  "20261214-atalanta-genoa": {
   "id": "20261214-atalanta-genoa",
@@ -109314,36 +110346,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6062
+    "p": 0.6062,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8306
+    "p": 0.8306,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6035
+    "p": 0.6035,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5791
+    "p": 0.5791,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1037
+    "p": 0.1037,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8306
+    "p": 0.8306,
+    "won": true
    },
    "VALUE": {
     "sel": "1",
     "p": 0.6062,
     "odds": 1.79,
-    "edge": 0.0851
+    "edge": 0.0851,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-0"
  },
  "20261214-eldense-andorra": {
   "id": "20261214-eldense-andorra",
@@ -109363,26 +110402,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3902
+    "p": 0.3902,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6926
+    "p": 0.6926,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5336
+    "p": 0.5336,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5345
+    "p": 0.5345,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1438
+    "p": 0.1438,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261214-juventus-monza": {
   "id": "20261214-juventus-monza",
@@ -109402,30 +110446,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7076
+    "p": 0.7076,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8721
+    "p": 0.8721,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.616
+    "p": 0.616,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5204
+    "p": 0.5204,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1138
+    "p": 0.1138,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8721
+    "p": 0.8721,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261214-sochaux-montpellier": {
   "id": "20261214-sochaux-montpellier",
@@ -109445,32 +110495,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4022
+    "p": 0.4022,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6671
+    "p": 0.6671,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5266
+    "p": 0.5266,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.521
+    "p": 0.521,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.126
+    "p": 0.126,
+    "won": false
    },
    "VALUE": {
     "sel": "1",
     "p": 0.3329,
     "odds": 3.48,
-    "edge": 0.1585
+    "edge": 0.1585,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261214-espanol-celta": {
   "id": "20261214-espanol-celta",
@@ -109490,26 +110546,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3855
+    "p": 0.3855,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6829
+    "p": 0.6829,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5443
+    "p": 0.5443,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5228
+    "p": 0.5228,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1414
+    "p": 0.1414,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261214-hull-tottenham": {
   "id": "20261214-hull-tottenham",
@@ -109529,32 +110590,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4677
+    "p": 0.4677,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7331
+    "p": 0.7331,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5031
+    "p": 0.5031,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5432
+    "p": 0.5432,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.126
+    "p": 0.126,
+    "won": false
    },
    "VALUE": {
     "sel": "1",
     "p": 0.2669,
     "odds": 4.51,
-    "edge": 0.2039
+    "edge": 0.2039,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261214-benfica-spbraga": {
   "id": "20261214-benfica-spbraga",
@@ -109574,27 +110641,115 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6861
+    "p": 0.6861,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8738
+    "p": 0.8738,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5948
+    "p": 0.5948,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5128
+    "p": 0.5128,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1138
+    "p": 0.1138,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8738
+    "p": 0.8738,
+    "won": true
+   }
+  },
+  "score": "3-2"
+ },
+ "20261216-atromitos-aek": {
+  "id": "20261216-atromitos-aek",
+  "published": "2026-12-16T01:12:10Z",
+  "version": "20261216T011057Z",
+  "kickoff": "2026-12-16T17:00:00Z",
+  "date": "2026-12-16",
+  "div": "G1",
+  "league": "Super League",
+  "home": "Atromitos",
+  "away": "AEK",
+  "probs": [
+   0.1163,
+   0.1787,
+   0.705
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.705
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.8837
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5785
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5193
+   },
+   "CS": {
+    "sel": "0-2",
+    "p": 0.1232
+   },
+   "SAFE": {
+    "sel": "X2",
+    "p": 0.8837
+   }
+  },
+  "score": null
+ },
+ "20261217-crewe-salford": {
+  "id": "20261217-crewe-salford",
+  "published": "2026-12-16T01:12:10Z",
+  "version": "20261216T011057Z",
+  "kickoff": "2026-12-17T20:00:00Z",
+  "date": "2026-12-17",
+  "div": "E3",
+  "league": "League Two",
+  "home": "Crewe",
+  "away": "Salford",
+  "probs": [
+   0.3451,
+   0.2664,
+   0.3886
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.3886
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.6549
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.531
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.575
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1254
    }
   },
   "score": null
