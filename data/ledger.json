@@ -110753,5 +110753,633 @@
    }
   },
   "score": null
+ },
+ "20261226-astonvilla-leeds": {
+  "id": "20261226-astonvilla-leeds",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T12:30:00Z",
+  "date": "2026-12-26",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Aston Villa",
+  "away": "Leeds",
+  "probs": [
+   0.5359,
+   0.2471,
+   0.217
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5359
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.783
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5446
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5609
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1164
+   }
+  },
+  "score": null
+ },
+ "20261226-bolton-burnley": {
+  "id": "20261226-bolton-burnley",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T12:30:00Z",
+  "date": "2026-12-26",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Bolton",
+  "away": "Burnley",
+  "probs": [
+   0.4418,
+   0.284,
+   0.2742
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4418
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7258
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5054
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5558
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1347
+   }
+  },
+  "score": null
+ },
+ "20261226-sheffieldunited-middlesbrough": {
+  "id": "20261226-sheffieldunited-middlesbrough",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T12:30:00Z",
+  "date": "2026-12-26",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Sheffield United",
+  "away": "Middlesbrough",
+  "probs": [
+   0.3615,
+   0.3042,
+   0.3343
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3615
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6657
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5121
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5572
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1444
+   }
+  },
+  "score": null
+ },
+ "20261226-stoke-wrexham": {
+  "id": "20261226-stoke-wrexham",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "date": "2026-12-26",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Stoke",
+  "away": "Wrexham",
+  "probs": [
+   0.3625,
+   0.2958,
+   0.3417
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3625
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6583
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5621
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5059
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1402
+   }
+  },
+  "score": null
+ },
+ "20261226-preston-derby": {
+  "id": "20261226-preston-derby",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "date": "2026-12-26",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Preston",
+  "away": "Derby",
+  "probs": [
+   0.3786,
+   0.3065,
+   0.3149
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3786
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6851
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5129
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5573
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1455
+   }
+  },
+  "score": null
+ },
+ "20261226-portsmouth-watford": {
+  "id": "20261226-portsmouth-watford",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "date": "2026-12-26",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Portsmouth",
+  "away": "Watford",
+  "probs": [
+   0.5282,
+   0.2626,
+   0.2092
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5282
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7908
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.533
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5082
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1245
+   }
+  },
+  "score": null
+ },
+ "20261226-lincoln-westbrom": {
+  "id": "20261226-lincoln-westbrom",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "date": "2026-12-26",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Lincoln",
+  "away": "West Brom",
+  "probs": [
+   0.2528,
+   0.2816,
+   0.4657
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.4657
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7472
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5008
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5473
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1337
+   }
+  },
+  "score": null
+ },
+ "20261226-charlton-southampton": {
+  "id": "20261226-charlton-southampton",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "date": "2026-12-26",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Charlton",
+  "away": "Southampton",
+  "probs": [
+   0.3411,
+   0.258,
+   0.4009
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.4009
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.6589
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5552
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5922
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1202
+   }
+  },
+  "score": null
+ },
+ "20261226-everton-sunderland": {
+  "id": "20261226-everton-sunderland",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "date": "2026-12-26",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Everton",
+  "away": "Sunderland",
+  "probs": [
+   0.5012,
+   0.2899,
+   0.2089
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5012
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7911
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.542
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5029
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1376
+   }
+  },
+  "score": null
+ },
+ "20261226-blackburn-birmingham": {
+  "id": "20261226-blackburn-birmingham",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "date": "2026-12-26",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Blackburn",
+  "away": "Birmingham",
+  "probs": [
+   0.3743,
+   0.2748,
+   0.3509
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3743
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6491
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.511
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.542
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1306
+   }
+  },
+  "score": null
+ },
+ "20261226-tottenham-bournemouth": {
+  "id": "20261226-tottenham-bournemouth",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "date": "2026-12-26",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Tottenham",
+  "away": "Bournemouth",
+  "probs": [
+   0.3615,
+   0.2857,
+   0.3528
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3615
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6472
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5034
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.555
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1355
+   }
+  },
+  "score": null
+ },
+ "20261226-ipswich-brentford": {
+  "id": "20261226-ipswich-brentford",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "date": "2026-12-26",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Ipswich",
+  "away": "Brentford",
+  "probs": [
+   0.2066,
+   0.2425,
+   0.5509
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.5509
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7934
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5571
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5656
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1139
+   }
+  },
+  "score": null
+ },
+ "20261226-fulham-brighton": {
+  "id": "20261226-fulham-brighton",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "date": "2026-12-26",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Fulham",
+  "away": "Brighton",
+  "probs": [
+   0.2861,
+   0.2811,
+   0.4328
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.4328
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7139
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5058
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5461
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1335
+   }
+  },
+  "score": null
+ },
+ "20261226-westham-norwich": {
+  "id": "20261226-westham-norwich",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "date": "2026-12-26",
+  "div": "E1",
+  "league": "Championship",
+  "home": "West Ham",
+  "away": "Norwich",
+  "probs": [
+   0.5279,
+   0.2583,
+   0.2137
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5279
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7863
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5567
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5769
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1209
+   }
+  },
+  "score": null
+ },
+ "20261226-cardiff-millwall": {
+  "id": "20261226-cardiff-millwall",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "date": "2026-12-26",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Cardiff",
+  "away": "Millwall",
+  "probs": [
+   0.428,
+   0.275,
+   0.2971
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.428
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7029
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.563
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6045
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1273
+   }
+  },
+  "score": null
+ },
+ "20261226-wolves-swansea": {
+  "id": "20261226-wolves-swansea",
+  "published": "2026-12-16T16:02:50Z",
+  "version": "20261216T160123Z",
+  "kickoff": "2026-12-26T15:00:00Z",
+  "date": "2026-12-26",
+  "div": "E1",
+  "league": "Championship",
+  "home": "Wolves",
+  "away": "Swansea",
+  "probs": [
+   0.6195,
+   0.2225,
+   0.1581
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6195
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8419
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5954
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5596
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1038
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8419
+   }
+  },
+  "score": null
  }
 }
