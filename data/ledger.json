@@ -110690,30 +110690,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.705
+    "p": 0.705,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8837
+    "p": 0.8837,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5785
+    "p": 0.5785,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5193
+    "p": 0.5193,
+    "won": true
    },
    "CS": {
     "sel": "0-2",
-    "p": 0.1232
+    "p": 0.1232,
+    "won": false
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.8837
+    "p": 0.8837,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-3"
  },
  "20261217-crewe-salford": {
   "id": "20261217-crewe-salford",
@@ -111378,6 +111384,88 @@
    "SAFE": {
     "sel": "1X",
     "p": 0.8419
+   }
+  },
+  "score": null
+ },
+ "20261226-hull-liverpool": {
+  "id": "20261226-hull-liverpool",
+  "published": "2026-12-17T11:42:34Z",
+  "version": "20261217T114138Z",
+  "kickoff": "2026-12-26T17:30:00Z",
+  "date": "2026-12-26",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Hull",
+  "away": "Liverpool",
+  "probs": [
+   0.1774,
+   0.2189,
+   0.6037
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.6037
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.8226
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.648
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6193
+   },
+   "CS": {
+    "sel": "1-2",
+    "p": 0.0981
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8497
+   }
+  },
+  "score": null
+ },
+ "20261226-newcastle-mancity": {
+  "id": "20261226-newcastle-mancity",
+  "published": "2026-12-17T11:42:34Z",
+  "version": "20261217T114138Z",
+  "kickoff": "2026-12-26T20:00:00Z",
+  "date": "2026-12-26",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Newcastle",
+  "away": "Man City",
+  "probs": [
+   0.2434,
+   0.2373,
+   0.5192
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.5192
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7566
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5339
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5475
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1123
    }
   },
   "score": null
