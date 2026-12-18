@@ -101082,26 +101082,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.437
+    "p": 0.437,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7063
+    "p": 0.7063,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5011
+    "p": 0.5011,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5484
+    "p": 0.5484,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1278
+    "p": 0.1278,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261217-pafos-heartofmidlothian": {
   "id": "20261217-pafos-heartofmidlothian",
@@ -101121,26 +101126,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5815
+    "p": 0.5815,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7945
+    "p": 0.7945,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.532
+    "p": 0.532,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5184
+    "p": 0.5184,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1157
+    "p": 0.1157,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-2"
  },
  "20261217-kaunozalgiris-scfreiburg": {
   "id": "20261217-kaunozalgiris-scfreiburg",
@@ -101160,30 +101170,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.6173
+    "p": 0.6173,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7718
+    "p": 0.7718,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6191
+    "p": 0.6191,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5664
+    "p": 0.5664,
+    "won": false
    },
    "CS": {
     "sel": "1-2",
-    "p": 0.1089
+    "p": 0.1089,
+    "won": false
    },
    "SAFE": {
     "sel": "12",
-    "p": 0.8455
+    "p": 0.8455,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-3"
  },
  "20261217-kaagent-skbrann": {
   "id": "20261217-kaagent-skbrann",
@@ -101203,26 +101219,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5596
+    "p": 0.5596,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7964
+    "p": 0.7964,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.509
+    "p": 0.509,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5071
+    "p": 0.5071,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1141
+    "p": 0.1141,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261217-redstarbelgrade-trabzonspor": {
   "id": "20261217-redstarbelgrade-trabzonspor",
@@ -101242,26 +101263,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4386
+    "p": 0.4386,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6557
+    "p": 0.6557,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5087
+    "p": 0.5087,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5106
+    "p": 0.5106,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1122
+    "p": 0.1122,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261217-jablonec-iberia1999": {
   "id": "20261217-jablonec-iberia1999",
@@ -101281,26 +101307,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5211
+    "p": 0.5211,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7678
+    "p": 0.7678,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5453
+    "p": 0.5453,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5227
+    "p": 0.5227,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1316
+    "p": 0.1316,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261217-interdescaldes-agf": {
   "id": "20261217-interdescaldes-agf",
@@ -101320,26 +101351,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3661
+    "p": 0.3661,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6827
+    "p": 0.6827,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5794
+    "p": 0.5794,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5008
+    "p": 0.5008,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1497
+    "p": 0.1497,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261217-fctwente-kairatalmaty": {
   "id": "20261217-fctwente-kairatalmaty",
@@ -101359,30 +101395,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6204
+    "p": 0.6204,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8163
+    "p": 0.8163,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.557
+    "p": 0.557,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5155
+    "p": 0.5155,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1104
+    "p": 0.1104,
+    "won": true
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8163
+    "p": 0.8163,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261217-braga-egnatia": {
   "id": "20261217-braga-egnatia",
@@ -101402,30 +101444,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.663
+    "p": 0.663,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8461
+    "p": 0.8461,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5434
+    "p": 0.5434,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5191
+    "p": 0.5191,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1228
+    "p": 0.1228,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8461
+    "p": 0.8461,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-2"
  },
  "20261217-fcmidtjylland-hajduksplit": {
   "id": "20261217-fcmidtjylland-hajduksplit",
@@ -101445,26 +101493,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.457
+    "p": 0.457,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6831
+    "p": 0.6831,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5291
+    "p": 0.5291,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5047
+    "p": 0.5047,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1213
+    "p": 0.1213,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261217-fclugano-sint-truidense": {
   "id": "20261217-fclugano-sint-truidense",
@@ -101484,26 +101537,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4378
+    "p": 0.4378,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7212
+    "p": 0.7212,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5156
+    "p": 0.5156,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5655
+    "p": 0.5655,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.134
+    "p": 0.134,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261217-cskasofia-fcthun": {
   "id": "20261217-cskasofia-fcthun",
@@ -101523,26 +101581,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3834
+    "p": 0.3834,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6377
+    "p": 0.6377,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5186
+    "p": 0.5186,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.557
+    "p": 0.557,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1203
+    "p": 0.1203,
+    "won": false
    }
   },
-  "score": null
+  "score": "4-1"
  },
  "20261217-boracbanjaluka-rigafc": {
   "id": "20261217-boracbanjaluka-rigafc",
@@ -101562,26 +101625,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4226
+    "p": 0.4226,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.693
+    "p": 0.693,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5582
+    "p": 0.5582,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5076
+    "p": 0.5076,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.128
+    "p": 0.128,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-6"
  },
  "20261217-atalanta-mjllbyaif": {
   "id": "20261217-atalanta-mjllbyaif",
@@ -101601,30 +101669,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7086
+    "p": 0.7086,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8854
+    "p": 0.8854,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5662
+    "p": 0.5662,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5217
+    "p": 0.5217,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1268
+    "p": 0.1268,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8854
+    "p": 0.8854,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-0"
  },
  "20261217-asmonaco-lincolnredimps": {
   "id": "20261217-asmonaco-lincolnredimps",
@@ -101644,30 +101718,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.7353
+    "p": 0.7353,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8983
+    "p": 0.8983,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5702
+    "p": 0.5702,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5465
+    "p": 0.5465,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1337
+    "p": 0.1337,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8983
+    "p": 0.8983,
+    "won": true
    }
   },
-  "score": null
+  "score": "6-0"
  },
  "20261217-ajaxamsterdam-getafe": {
   "id": "20261217-ajaxamsterdam-getafe",
@@ -101687,30 +101767,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6548
+    "p": 0.6548,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8418
+    "p": 0.8418,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5415
+    "p": 0.5415,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.515
+    "p": 0.515,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1223
+    "p": 0.1223,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8418
+    "p": 0.8418,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261217-universitateacraiova-fckbenhavn": {
   "id": "20261217-universitateacraiova-fckbenhavn",
@@ -101730,26 +101816,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3972
+    "p": 0.3972,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6035
+    "p": 0.6035,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5531
+    "p": 0.5531,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5623
+    "p": 0.5623,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.097
+    "p": 0.097,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-3"
  },
  "20261217-fcnordsjlland-kupskuopio": {
   "id": "20261217-fcnordsjlland-kupskuopio",
@@ -101769,30 +101860,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6837
+    "p": 0.6837,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8584
+    "p": 0.8584,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5567
+    "p": 0.5567,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5132
+    "p": 0.5132,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1233
+    "p": 0.1233,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8584
+    "p": 0.8584,
+    "won": true
    }
   },
-  "score": null
+  "score": "5-1"
  },
  "20261218-pyramidsfc-alhilalomdurman": {
   "id": "20261218-pyramidsfc-alhilalomdurman",
@@ -111907,6 +112004,49 @@
    "CS": {
     "sel": "1-1",
     "p": 0.1281
+   }
+  },
+  "score": null
+ },
+ "20261227-crystalpalace-arsenal": {
+  "id": "20261227-crystalpalace-arsenal",
+  "published": "2026-12-18T11:21:04Z",
+  "version": "20261218T111940Z",
+  "kickoff": "2026-12-27T19:00:00Z",
+  "date": "2026-12-27",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Crystal Palace",
+  "away": "Arsenal",
+  "probs": [
+   0.146,
+   0.1699,
+   0.6841
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.6841
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.854
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6123
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5378
+   },
+   "CS": {
+    "sel": "0-2",
+    "p": 0.1091
+   },
+   "SAFE": {
+    "sel": "X2",
+    "p": 0.854
    }
   },
   "score": null
