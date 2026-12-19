@@ -102001,30 +102001,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6303
+    "p": 0.6303,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8287
+    "p": 0.8287,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5055
+    "p": 0.5055,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5597
+    "p": 0.5597,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1301
+    "p": 0.1301,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8287
+    "p": 0.8287,
+    "won": true
    }
   },
-  "score": null
+  "score": "4-3"
  },
  "20261218-crbelouizdad-asmaniemaunion": {
   "id": "20261218-crbelouizdad-asmaniemaunion",
@@ -102044,26 +102050,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5371
+    "p": 0.5371,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7766
+    "p": 0.7766,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5782
+    "p": 0.5782,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5693
+    "p": 0.5693,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.143
+    "p": 0.143,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261218-westbrom-sheffieldunited": {
   "id": "20261218-westbrom-sheffieldunited",
