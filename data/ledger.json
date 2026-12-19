@@ -102336,30 +102336,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4604
+    "p": 0.4604,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7429
+    "p": 0.7429,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.6465
+    "p": 0.6465,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5973
+    "p": 0.5973,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1497
+    "p": 0.1497,
+    "won": false
    },
    "SAFE": {
     "sel": "U3.5",
-    "p": 0.8374
+    "p": 0.8374,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261219-unionberlin-hoffenheim": {
   "id": "20261219-unionberlin-hoffenheim",
