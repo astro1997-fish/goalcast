@@ -105193,30 +105193,36 @@
   "tips": {
    "1X2": {
     "sel": "X",
-    "p": 0.3886
+    "p": 0.3886,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6947
+    "p": 0.6947,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.6979
+    "p": 0.6979,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5795
+    "p": 0.5795,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1709
+    "p": 0.1709,
+    "won": false
    },
    "SAFE": {
     "sel": "U3.5",
-    "p": 0.858
+    "p": 0.858,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261220-wilietesc-fcnouadhibou": {
   "id": "20261220-wilietesc-fcnouadhibou",
@@ -105236,30 +105242,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6106
+    "p": 0.6106,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8276
+    "p": 0.8276,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5019
+    "p": 0.5019,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5263
+    "p": 0.5263,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1293
+    "p": 0.1293,
+    "won": true
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8276
+    "p": 0.8276,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261220-alahly-rajacasablanca": {
   "id": "20261220-alahly-rajacasablanca",
@@ -105279,30 +105291,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6211
+    "p": 0.6211,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8386
+    "p": 0.8386,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5077
+    "p": 0.5077,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5432
+    "p": 0.5432,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1296
+    "p": 0.1296,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8386
+    "p": 0.8386,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-1"
  },
  "20261220-ralbamako-associaoblackbulls": {
   "id": "20261220-ralbamako-associaoblackbulls",
@@ -105322,26 +105340,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4515
+    "p": 0.4515,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7033
+    "p": 0.7033,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5626
+    "p": 0.5626,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5229
+    "p": 0.5229,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1276
+    "p": 0.1276,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-3"
  },
  "20261220-psveindhoven-zwolle": {
   "id": "20261220-psveindhoven-zwolle",
@@ -105404,30 +105427,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6363
+    "p": 0.6363,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8427
+    "p": 0.8427,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5437
+    "p": 0.5437,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5831
+    "p": 0.5831,
+    "won": false
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1516
+    "p": 0.1516,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8427
+    "p": 0.8427,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261212-erzurumspor-kasimpasa": {
   "id": "20261212-erzurumspor-kasimpasa",
@@ -117214,6 +117243,295 @@
    "CS": {
     "sel": "1-1",
     "p": 0.1438
+   }
+  },
+  "score": null
+ },
+ "20261230-coventry-brentford": {
+  "id": "20261230-coventry-brentford",
+  "published": "2026-12-21T13:00:23Z",
+  "version": "20261221T125848Z",
+  "kickoff": "2026-12-30T19:30:00Z",
+  "date": "2026-12-30",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Coventry",
+  "away": "Brentford",
+  "probs": [
+   0.2357,
+   0.2547,
+   0.5096
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.5096
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7643
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5883
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6076
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1168
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.814
+   }
+  },
+  "score": null
+ },
+ "20261230-crystalpalace-bournemouth": {
+  "id": "20261230-crystalpalace-bournemouth",
+  "published": "2026-12-21T13:00:23Z",
+  "version": "20261221T125848Z",
+  "kickoff": "2026-12-30T19:30:00Z",
+  "date": "2026-12-30",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Crystal Palace",
+  "away": "Bournemouth",
+  "probs": [
+   0.2262,
+   0.247,
+   0.5267
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.5267
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7738
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.577
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.585
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1148
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8054
+   }
+  },
+  "score": null
+ },
+ "20261230-fulham-arsenal": {
+  "id": "20261230-fulham-arsenal",
+  "published": "2026-12-21T13:00:23Z",
+  "version": "20261221T125848Z",
+  "kickoff": "2026-12-30T19:30:00Z",
+  "date": "2026-12-30",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Fulham",
+  "away": "Arsenal",
+  "probs": [
+   0.1943,
+   0.2312,
+   0.5745
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.5745
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.8057
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.559
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5578
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1088
+   },
+   "SAFE": {
+    "sel": "X2",
+    "p": 0.8057
+   }
+  },
+  "score": null
+ },
+ "20261230-manunited-sunderland": {
+  "id": "20261230-manunited-sunderland",
+  "published": "2026-12-21T13:00:23Z",
+  "version": "20261221T125848Z",
+  "kickoff": "2026-12-30T19:30:00Z",
+  "date": "2026-12-30",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Man United",
+  "away": "Sunderland",
+  "probs": [
+   0.6047,
+   0.2251,
+   0.1702
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6047
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8298
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5274
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5008
+   },
+   "CS": {
+    "sel": "1-0",
+    "p": 0.1123
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8298
+   }
+  },
+  "score": null
+ },
+ "20261230-newcastle-nottmforest": {
+  "id": "20261230-newcastle-nottmforest",
+  "published": "2026-12-21T13:00:23Z",
+  "version": "20261221T125848Z",
+  "kickoff": "2026-12-30T19:30:00Z",
+  "date": "2026-12-30",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Newcastle",
+  "away": "Nott'm Forest",
+  "probs": [
+   0.439,
+   0.2849,
+   0.2762
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.439
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7238
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5239
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.528
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1355
+   }
+  },
+  "score": null
+ },
+ "20261230-astonvilla-liverpool": {
+  "id": "20261230-astonvilla-liverpool",
+  "published": "2026-12-21T13:00:23Z",
+  "version": "20261221T125848Z",
+  "kickoff": "2026-12-30T20:15:00Z",
+  "date": "2026-12-30",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Aston Villa",
+  "away": "Liverpool",
+  "probs": [
+   0.4153,
+   0.2811,
+   0.3036
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4153
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6964
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5342
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5835
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1319
+   }
+  },
+  "score": null
+ },
+ "20261230-ipswich-chelsea": {
+  "id": "20261230-ipswich-chelsea",
+  "published": "2026-12-21T13:00:23Z",
+  "version": "20261221T125848Z",
+  "kickoff": "2026-12-30T20:15:00Z",
+  "date": "2026-12-30",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Ipswich",
+  "away": "Chelsea",
+  "probs": [
+   0.2174,
+   0.2464,
+   0.5362
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.5362
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7826
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5656
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5733
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1153
    }
   },
   "score": null
