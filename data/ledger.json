@@ -119148,5 +119148,48 @@
    }
   },
   "score": null
+ },
+ "20270101-leeds-everton": {
+  "id": "20270101-leeds-everton",
+  "published": "2026-12-23T12:19:41Z",
+  "version": "20261223T121811Z",
+  "kickoff": "2027-01-01T20:00:00Z",
+  "date": "2027-01-01",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Leeds",
+  "away": "Everton",
+  "probs": [
+   0.5721,
+   0.253,
+   0.1748
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5721
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8252
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5008
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5071
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1204
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8252
+   }
+  },
+  "score": null
  }
 }
