@@ -123136,5 +123136,212 @@
    }
   },
   "score": null
+ },
+ "20270105-everton-astonvilla": {
+  "id": "20270105-everton-astonvilla",
+  "published": "2026-12-27T11:51:36Z",
+  "version": "20261227T115009Z",
+  "kickoff": "2027-01-05T19:30:00Z",
+  "date": "2027-01-05",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Everton",
+  "away": "Aston Villa",
+  "probs": [
+   0.2655,
+   0.2628,
+   0.4718
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.4718
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7345
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5506
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5838
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1229
+   }
+  },
+  "score": null
+ },
+ "20270105-nottmforest-hull": {
+  "id": "20270105-nottmforest-hull",
+  "published": "2026-12-27T11:51:36Z",
+  "version": "20261227T115009Z",
+  "kickoff": "2027-01-05T19:30:00Z",
+  "date": "2027-01-05",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Nott'm Forest",
+  "away": "Hull",
+  "probs": [
+   0.5747,
+   0.2674,
+   0.1579
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5747
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8421
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5291
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5396
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1268
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8421
+   }
+  },
+  "score": null
+ },
+ "20270105-arsenal-brentford": {
+  "id": "20270105-arsenal-brentford",
+  "published": "2026-12-27T11:51:36Z",
+  "version": "20261227T115009Z",
+  "kickoff": "2027-01-05T19:30:00Z",
+  "date": "2027-01-05",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Arsenal",
+  "away": "Brentford",
+  "probs": [
+   0.6957,
+   0.1633,
+   0.141
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6957
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.859
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6818
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5949
+   },
+   "CS": {
+    "sel": "2-1",
+    "p": 0.101
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8637
+   }
+  },
+  "score": null
+ },
+ "20270105-brighton-bournemouth": {
+  "id": "20270105-brighton-bournemouth",
+  "published": "2026-12-27T11:51:36Z",
+  "version": "20261227T115009Z",
+  "kickoff": "2027-01-05T19:30:00Z",
+  "date": "2027-01-05",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Brighton",
+  "away": "Bournemouth",
+  "probs": [
+   0.4744,
+   0.273,
+   0.2526
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4744
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7474
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5161
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5536
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1293
+   }
+  },
+  "score": null
+ },
+ "20270105-sunderland-liverpool": {
+  "id": "20270105-sunderland-liverpool",
+  "published": "2026-12-27T11:51:36Z",
+  "version": "20261227T115009Z",
+  "kickoff": "2027-01-05T20:15:00Z",
+  "date": "2027-01-05",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Sunderland",
+  "away": "Liverpool",
+  "probs": [
+   0.1881,
+   0.2447,
+   0.5671
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.5671
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.8119
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5357
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5462
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1158
+   },
+   "SAFE": {
+    "sel": "X2",
+    "p": 0.8119
+   }
+  },
+  "score": null
  }
 }
