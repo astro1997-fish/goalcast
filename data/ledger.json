@@ -123343,5 +123343,419 @@
    }
   },
   "score": null
+ },
+ "20270106-sassuolo-udinese": {
+  "id": "20270106-sassuolo-udinese",
+  "published": "2026-12-27T18:33:59Z",
+  "version": "20261227T183238Z",
+  "kickoff": "2027-01-06T14:00:00Z",
+  "date": "2027-01-06",
+  "div": "I1",
+  "league": "Serie A",
+  "home": "Sassuolo",
+  "away": "Udinese",
+  "probs": [
+   0.4132,
+   0.2824,
+   0.3044
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4132
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6956
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5261
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5783
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.133
+   }
+  },
+  "score": null
+ },
+ "20270106-atalanta-como": {
+  "id": "20270106-atalanta-como",
+  "published": "2026-12-27T18:33:59Z",
+  "version": "20261227T183238Z",
+  "kickoff": "2027-01-06T14:00:00Z",
+  "date": "2027-01-06",
+  "div": "I1",
+  "league": "Serie A",
+  "home": "Atalanta",
+  "away": "Como",
+  "probs": [
+   0.283,
+   0.2883,
+   0.4287
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.4287
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.717
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5581
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6081
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1334
+   }
+  },
+  "score": null
+ },
+ "20270106-frosinone-bologna": {
+  "id": "20270106-frosinone-bologna",
+  "published": "2026-12-27T18:33:59Z",
+  "version": "20261227T183238Z",
+  "kickoff": "2027-01-06T14:00:00Z",
+  "date": "2027-01-06",
+  "div": "I1",
+  "league": "Serie A",
+  "home": "Frosinone",
+  "away": "Bologna",
+  "probs": [
+   0.3614,
+   0.2514,
+   0.3872
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.3872
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.6386
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6145
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.641
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.112
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8286
+   }
+  },
+  "score": null
+ },
+ "20270106-genoa-monza": {
+  "id": "20270106-genoa-monza",
+  "published": "2026-12-27T18:33:59Z",
+  "version": "20261227T183238Z",
+  "kickoff": "2027-01-06T14:00:00Z",
+  "date": "2027-01-06",
+  "div": "I1",
+  "league": "Serie A",
+  "home": "Genoa",
+  "away": "Monza",
+  "probs": [
+   0.3691,
+   0.2771,
+   0.3538
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3691
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6462
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5007
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5527
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1315
+   }
+  },
+  "score": null
+ },
+ "20270106-juventus-torino": {
+  "id": "20270106-juventus-torino",
+  "published": "2026-12-27T18:33:59Z",
+  "version": "20261227T183238Z",
+  "kickoff": "2027-01-06T14:00:00Z",
+  "date": "2027-01-06",
+  "div": "I1",
+  "league": "Serie A",
+  "home": "Juventus",
+  "away": "Torino",
+  "probs": [
+   0.6574,
+   0.2008,
+   0.1418
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6574
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8582
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5921
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5363
+   },
+   "CS": {
+    "sel": "2-0",
+    "p": 0.1072
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8582
+   }
+  },
+  "score": null
+ },
+ "20270106-lazio-inter": {
+  "id": "20270106-lazio-inter",
+  "published": "2026-12-27T18:33:59Z",
+  "version": "20261227T183238Z",
+  "kickoff": "2027-01-06T14:00:00Z",
+  "date": "2027-01-06",
+  "div": "I1",
+  "league": "Serie A",
+  "home": "Lazio",
+  "away": "Inter",
+  "probs": [
+   0.2998,
+   0.2486,
+   0.4517
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.4517
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7002
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6118
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6317
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1115
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8271
+   }
+  },
+  "score": null
+ },
+ "20270106-lecce-parma": {
+  "id": "20270106-lecce-parma",
+  "published": "2026-12-27T18:33:59Z",
+  "version": "20261227T183238Z",
+  "kickoff": "2027-01-06T14:00:00Z",
+  "date": "2027-01-06",
+  "div": "I1",
+  "league": "Serie A",
+  "home": "Lecce",
+  "away": "Parma",
+  "probs": [
+   0.4508,
+   0.274,
+   0.2753
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4508
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7247
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5178
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5276
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1303
+   }
+  },
+  "score": null
+ },
+ "20270106-milan-fiorentina": {
+  "id": "20270106-milan-fiorentina",
+  "published": "2026-12-27T18:33:59Z",
+  "version": "20261227T183238Z",
+  "kickoff": "2027-01-06T14:00:00Z",
+  "date": "2027-01-06",
+  "div": "I1",
+  "league": "Serie A",
+  "home": "Milan",
+  "away": "Fiorentina",
+  "probs": [
+   0.6651,
+   0.1923,
+   0.1426
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6651
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8574
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5884
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5204
+   },
+   "CS": {
+    "sel": "2-0",
+    "p": 0.1106
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8574
+   }
+  },
+  "score": null
+ },
+ "20270106-napoli-cagliari": {
+  "id": "20270106-napoli-cagliari",
+  "published": "2026-12-27T18:33:59Z",
+  "version": "20261227T183238Z",
+  "kickoff": "2027-01-06T14:00:00Z",
+  "date": "2027-01-06",
+  "div": "I1",
+  "league": "Serie A",
+  "home": "Napoli",
+  "away": "Cagliari",
+  "probs": [
+   0.7603,
+   0.1385,
+   0.1013
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.7603
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8987
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5882
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5558
+   },
+   "CS": {
+    "sel": "2-0",
+    "p": 0.1365
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8987
+   }
+  },
+  "score": null
+ },
+ "20270106-venezia-roma": {
+  "id": "20270106-venezia-roma",
+  "published": "2026-12-27T18:33:59Z",
+  "version": "20261227T183238Z",
+  "kickoff": "2027-01-06T14:00:00Z",
+  "date": "2027-01-06",
+  "div": "I1",
+  "league": "Serie A",
+  "home": "Venezia",
+  "away": "Roma",
+  "probs": [
+   0.1603,
+   0.2067,
+   0.6331
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.6331
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.8397
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6285
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5827
+   },
+   "CS": {
+    "sel": "1-2",
+    "p": 0.0987
+   },
+   "SAFE": {
+    "sel": "X2",
+    "p": 0.8397
+   }
+  },
+  "score": null
  }
 }
