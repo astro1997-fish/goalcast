@@ -123757,5 +123757,161 @@
    }
   },
   "score": null
+ },
+ "20270106-ipswich-coventry": {
+  "id": "20270106-ipswich-coventry",
+  "published": "2026-12-28T14:16:34Z",
+  "version": "20261228T141528Z",
+  "kickoff": "2027-01-06T19:30:00Z",
+  "date": "2027-01-06",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Ipswich",
+  "away": "Coventry",
+  "probs": [
+   0.3979,
+   0.2543,
+   0.3478
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3979
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6522
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5048
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5358
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1209
+   }
+  },
+  "score": null
+ },
+ "20270106-crystalpalace-chelsea": {
+  "id": "20270106-crystalpalace-chelsea",
+  "published": "2026-12-28T14:16:34Z",
+  "version": "20261228T141528Z",
+  "kickoff": "2027-01-06T19:30:00Z",
+  "date": "2027-01-06",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Crystal Palace",
+  "away": "Chelsea",
+  "probs": [
+   0.2258,
+   0.2619,
+   0.5123
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.5123
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7742
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5339
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5558
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1237
+   }
+  },
+  "score": null
+ },
+ "20270106-fulham-tottenham": {
+  "id": "20270106-fulham-tottenham",
+  "published": "2026-12-28T14:16:34Z",
+  "version": "20261228T141528Z",
+  "kickoff": "2027-01-06T19:30:00Z",
+  "date": "2027-01-06",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Fulham",
+  "away": "Tottenham",
+  "probs": [
+   0.3774,
+   0.2856,
+   0.337
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3774
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.663
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.514
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5447
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1357
+   }
+  },
+  "score": null
+ },
+ "20270106-leeds-mancity": {
+  "id": "20270106-leeds-mancity",
+  "published": "2026-12-28T14:16:34Z",
+  "version": "20261228T141528Z",
+  "kickoff": "2027-01-06T20:15:00Z",
+  "date": "2027-01-06",
+  "div": "E0",
+  "league": "Premier League",
+  "home": "Leeds",
+  "away": "Man City",
+  "probs": [
+   0.2831,
+   0.2501,
+   0.4668
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.4668
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7169
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5281
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5588
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1182
+   }
+  },
+  "score": null
  }
 }
