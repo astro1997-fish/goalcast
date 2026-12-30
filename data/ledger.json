@@ -126023,5 +126023,810 @@
    }
   },
   "score": null
+ },
+ "20270109-youngafricans-zamalek": {
+  "id": "20270109-youngafricans-zamalek",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201856Z",
+  "kickoff": "2027-01-09T13:00:00Z",
+  "date": "2027-01-09",
+  "div": "caf.champions",
+  "league": "CAF Champions League",
+  "home": "Young Africans",
+  "away": "Zamalek",
+  "probs": [
+   0.3671,
+   0.2922,
+   0.3407
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3671
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6593
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.568
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5015
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1382
+   }
+  },
+  "score": null
+ },
+ "20270109-azamfc-asfar": {
+  "id": "20270109-azamfc-asfar",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201856Z",
+  "kickoff": "2027-01-09T13:00:00Z",
+  "date": "2027-01-09",
+  "div": "caf.confed",
+  "league": "CAF Confederation Cup",
+  "home": "Azam FC",
+  "away": "AS FAR",
+  "probs": [
+   0.3199,
+   0.3567,
+   0.3233
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "X",
+    "p": 0.3567
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.6801
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.6926
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5913
+   },
+   "CS": {
+    "sel": "0-0",
+    "p": 0.1574
+   },
+   "SAFE": {
+    "sel": "U3.5",
+    "p": 0.86
+   }
+  },
+  "score": null
+ },
+ "20270109-werderbremen-unionberlin": {
+  "id": "20270109-werderbremen-unionberlin",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201819Z",
+  "kickoff": "2027-01-09T14:00:00Z",
+  "date": "2027-01-09",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Werder Bremen",
+  "away": "Union Berlin",
+  "probs": [
+   0.5658,
+   0.2442,
+   0.19
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5658
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.81
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6093
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6052
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1113
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8286
+   }
+  },
+  "score": null
+ },
+ "20270109-stuttgart-augsburg": {
+  "id": "20270109-stuttgart-augsburg",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201819Z",
+  "kickoff": "2027-01-09T14:00:00Z",
+  "date": "2027-01-09",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Stuttgart",
+  "away": "Augsburg",
+  "probs": [
+   0.4571,
+   0.2935,
+   0.2493
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4571
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7507
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6194
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6605
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1288
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8415
+   }
+  },
+  "score": null
+ },
+ "20270109-paderborn-rbleipzig": {
+  "id": "20270109-paderborn-rbleipzig",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201819Z",
+  "kickoff": "2027-01-09T14:00:00Z",
+  "date": "2027-01-09",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Paderborn",
+  "away": "RB Leipzig",
+  "probs": [
+   0.2082,
+   0.2196,
+   0.5722
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.5722
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7918
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.713
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6832
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.0885
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8872
+   }
+  },
+  "score": null
+ },
+ "20270109-mgladbach-bayernmunich": {
+  "id": "20270109-mgladbach-bayernmunich",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201819Z",
+  "kickoff": "2027-01-09T14:00:00Z",
+  "date": "2027-01-09",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "M'gladbach",
+  "away": "Bayern Munich",
+  "probs": [
+   0.1425,
+   0.1757,
+   0.6818
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.6818
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.8575
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6872
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6096
+   },
+   "CS": {
+    "sel": "1-2",
+    "p": 0.0988
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8688
+   }
+  },
+  "score": null
+ },
+ "20270109-dortmund-mainz": {
+  "id": "20270109-dortmund-mainz",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201819Z",
+  "kickoff": "2027-01-09T14:00:00Z",
+  "date": "2027-01-09",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Dortmund",
+  "away": "Mainz",
+  "probs": [
+   0.6602,
+   0.183,
+   0.1568
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6602
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8432
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.661
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6018
+   },
+   "CS": {
+    "sel": "2-1",
+    "p": 0.1039
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8528
+   }
+  },
+  "score": null
+ },
+ "20270109-hamburg-leverkusen": {
+  "id": "20270109-hamburg-leverkusen",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201819Z",
+  "kickoff": "2027-01-09T14:00:00Z",
+  "date": "2027-01-09",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Hamburg",
+  "away": "Leverkusen",
+  "probs": [
+   0.1366,
+   0.2133,
+   0.6501
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.6501
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.8634
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.7132
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6545
+   },
+   "CS": {
+    "sel": "1-2",
+    "p": 0.0886
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8899
+   }
+  },
+  "score": null
+ },
+ "20270109-fckoln-freiburg": {
+  "id": "20270109-fckoln-freiburg",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201819Z",
+  "kickoff": "2027-01-09T14:00:00Z",
+  "date": "2027-01-09",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "FC Koln",
+  "away": "Freiburg",
+  "probs": [
+   0.2216,
+   0.255,
+   0.5234
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.5234
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7784
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6943
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6917
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1035
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8814
+   }
+  },
+  "score": null
+ },
+ "20270109-einfrankfurt-schalke04": {
+  "id": "20270109-einfrankfurt-schalke04",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201819Z",
+  "kickoff": "2027-01-09T14:00:00Z",
+  "date": "2027-01-09",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Ein Frankfurt",
+  "away": "Schalke 04",
+  "probs": [
+   0.5882,
+   0.2332,
+   0.1786
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5882
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8214
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5987
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5828
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1077
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8214
+   }
+  },
+  "score": null
+ },
+ "20270109-hoffenheim-elversberg": {
+  "id": "20270109-hoffenheim-elversberg",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201819Z",
+  "kickoff": "2027-01-09T14:00:00Z",
+  "date": "2027-01-09",
+  "div": "D1",
+  "league": "Bundesliga",
+  "home": "Hoffenheim",
+  "away": "Elversberg",
+  "probs": [
+   0.5255,
+   0.2702,
+   0.2043
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5255
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7957
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6577
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6664
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1154
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.863
+   }
+  },
+  "score": null
+ },
+ "20270109-spartarotterdam-excelsior": {
+  "id": "20270109-spartarotterdam-excelsior",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201819Z",
+  "kickoff": "2027-01-09T15:30:00Z",
+  "date": "2027-01-09",
+  "div": "N1",
+  "league": "Eredivisie",
+  "home": "Sparta Rotterdam",
+  "away": "Excelsior",
+  "probs": [
+   0.3182,
+   0.2866,
+   0.3952
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.3952
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.6818
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.573
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6216
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1313
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8079
+   }
+  },
+  "score": null
+ },
+ "20270109-orlandopirates-colombesportivdudjaetlobo": {
+  "id": "20270109-orlandopirates-colombesportivdudjaetlobo",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201856Z",
+  "kickoff": "2027-01-09T16:00:00Z",
+  "date": "2027-01-09",
+  "div": "caf.champions",
+  "league": "CAF Champions League",
+  "home": "Orlando Pirates",
+  "away": "Colombe Sportiv Du Dja Et Lobo",
+  "probs": [
+   0.7067,
+   0.1884,
+   0.1049
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.7067
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8951
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5113
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5992
+   },
+   "CS": {
+    "sel": "2-0",
+    "p": 0.1426
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8951
+   }
+  },
+  "score": null
+ },
+ "20270109-petrodeluanda-esperancesportivedetunis": {
+  "id": "20270109-petrodeluanda-esperancesportivedetunis",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201856Z",
+  "kickoff": "2027-01-09T16:00:00Z",
+  "date": "2027-01-09",
+  "div": "caf.champions",
+  "league": "CAF Champions League",
+  "home": "Petro de Luanda",
+  "away": "Esperance Sportive de Tunis",
+  "probs": [
+   0.3377,
+   0.244,
+   0.4183
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.4183
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.6623
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5446
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5708
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1147
+   }
+  },
+  "score": null
+ },
+ "20270109-zwolle-utrecht": {
+  "id": "20270109-zwolle-utrecht",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201819Z",
+  "kickoff": "2027-01-09T17:45:00Z",
+  "date": "2027-01-09",
+  "div": "N1",
+  "league": "Eredivisie",
+  "home": "Zwolle",
+  "away": "Utrecht",
+  "probs": [
+   0.3133,
+   0.2888,
+   0.3979
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.3979
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.6867
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5632
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6139
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1332
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8016
+   }
+  },
+  "score": null
+ },
+ "20270109-willemii-ajax": {
+  "id": "20270109-willemii-ajax",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201819Z",
+  "kickoff": "2027-01-09T19:00:00Z",
+  "date": "2027-01-09",
+  "div": "N1",
+  "league": "Eredivisie",
+  "home": "Willem II",
+  "away": "Ajax",
+  "probs": [
+   0.118,
+   0.138,
+   0.744
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.744
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.882
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.7088
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5694
+   },
+   "CS": {
+    "sel": "0-2",
+    "p": 0.0951
+   },
+   "SAFE": {
+    "sel": "X2",
+    "p": 0.882
+   }
+  },
+  "score": null
+ },
+ "20270109-mcalger-clubafricain": {
+  "id": "20270109-mcalger-clubafricain",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201856Z",
+  "kickoff": "2027-01-09T19:00:00Z",
+  "date": "2027-01-09",
+  "div": "caf.champions",
+  "league": "CAF Champions League",
+  "home": "MC Alger",
+  "away": "Club Africain",
+  "probs": [
+   0.5035,
+   0.2702,
+   0.2263
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5035
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7737
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.6314
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5961
+   },
+   "CS": {
+    "sel": "1-0",
+    "p": 0.1559
+   },
+   "SAFE": {
+    "sel": "U3.5",
+    "p": 0.8271
+   }
+  },
+  "score": null
+ },
+ "20270109-rajacasablanca-alahly": {
+  "id": "20270109-rajacasablanca-alahly",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201856Z",
+  "kickoff": "2027-01-09T19:00:00Z",
+  "date": "2027-01-09",
+  "div": "caf.confed",
+  "league": "CAF Confederation Cup",
+  "home": "Raja Casablanca",
+  "away": "Al Ahly",
+  "probs": [
+   0.2989,
+   0.3002,
+   0.4009
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "2",
+    "p": 0.4009
+   },
+   "DC": {
+    "sel": "X2",
+    "p": 0.7011
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.5034
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5585
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1424
+   }
+  },
+  "score": null
+ },
+ "20270109-azalkmaar-heerenveen": {
+  "id": "20270109-azalkmaar-heerenveen",
+  "published": "2026-12-30T20:19:37Z",
+  "version": "20261230T201819Z",
+  "kickoff": "2027-01-09T20:00:00Z",
+  "date": "2027-01-09",
+  "div": "N1",
+  "league": "Eredivisie",
+  "home": "AZ Alkmaar",
+  "away": "Heerenveen",
+  "probs": [
+   0.4277,
+   0.2694,
+   0.3029
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4277
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6971
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5789
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.6169
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1234
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8087
+   }
+  },
+  "score": null
  }
 }
