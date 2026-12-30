@@ -125937,5 +125937,91 @@
    }
   },
   "score": null
+ },
+ "20270108-alahlitripoli-durbancity": {
+  "id": "20270108-alahlitripoli-durbancity",
+  "published": "2026-12-30T12:51:54Z",
+  "version": "20261230T125054Z",
+  "kickoff": "2027-01-08T16:00:00Z",
+  "date": "2027-01-08",
+  "div": "caf.confed",
+  "league": "CAF Confederation Cup",
+  "home": "Al Ahli Tripoli",
+  "away": "Durban City",
+  "probs": [
+   0.6784,
+   0.1741,
+   0.1475
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6784
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8525
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6368
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5355
+   },
+   "CS": {
+    "sel": "2-0",
+    "p": 0.1022
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8525
+   }
+  },
+  "score": null
+ },
+ "20270108-twente-forsittard": {
+  "id": "20270108-twente-forsittard",
+  "published": "2026-12-30T12:51:54Z",
+  "version": "20261230T125001Z",
+  "kickoff": "2027-01-08T19:00:00Z",
+  "date": "2027-01-08",
+  "div": "N1",
+  "league": "Eredivisie",
+  "home": "Twente",
+  "away": "For Sittard",
+  "probs": [
+   0.7593,
+   0.1543,
+   0.0864
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.7593
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.9136
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6506
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5039
+   },
+   "CS": {
+    "sel": "2-0",
+    "p": 0.1154
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.9136
+   }
+  },
+  "score": null
  }
 }
