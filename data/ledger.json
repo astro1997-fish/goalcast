@@ -112372,26 +112372,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4682
+    "p": 0.4682,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7456
+    "p": 0.7456,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.558
+    "p": 0.558,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5961
+    "p": 0.5961,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.129
+    "p": 0.129,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-1"
  },
  "20261227-estoril-alverca": {
   "id": "20261227-estoril-alverca",
@@ -112450,26 +112455,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4518
+    "p": 0.4518,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7039
+    "p": 0.7039,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5124
+    "p": 0.5124,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5234
+    "p": 0.5234,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1199
+    "p": 0.1199,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261227-santaclara-estrela": {
   "id": "20261227-santaclara-estrela",
@@ -117820,26 +117830,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4791
+    "p": 0.4791,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7753
+    "p": 0.7753,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5792
+    "p": 0.5792,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5249
+    "p": 0.5249,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1392
+    "p": 0.1392,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261229-hull-leeds": {
   "id": "20261229-hull-leeds",
@@ -117859,30 +117874,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5272
+    "p": 0.5272,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7757
+    "p": 0.7757,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5794
+    "p": 0.5794,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5934
+    "p": 0.5934,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.115
+    "p": 0.115,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8071
+    "p": 0.8071,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-5"
  },
  "20261229-tottenham-brighton": {
   "id": "20261229-tottenham-brighton",
@@ -117902,26 +117923,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4054
+    "p": 0.4054,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6861
+    "p": 0.6861,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5165
+    "p": 0.5165,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5399
+    "p": 0.5399,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1335
+    "p": 0.1335,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261229-birmingham-cardiff": {
   "id": "20261229-birmingham-cardiff",
@@ -117941,30 +117967,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5013
+    "p": 0.5013,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.766
+    "p": 0.766,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.6351
+    "p": 0.6351,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6563
+    "p": 0.6563,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1155
+    "p": 0.1155,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8466
+    "p": 0.8466,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-4"
  },
  "20261229-bristolcity-stoke": {
   "id": "20261229-bristolcity-stoke",
@@ -117984,26 +118016,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4026
+    "p": 0.4026,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6609
+    "p": 0.6609,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.522
+    "p": 0.522,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5222
+    "p": 0.5222,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1229
+    "p": 0.1229,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-3"
  },
  "20261229-burnley-lincoln": {
   "id": "20261229-burnley-lincoln",
@@ -118023,26 +118060,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4702
+    "p": 0.4702,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7337
+    "p": 0.7337,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5086
+    "p": 0.5086,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.529
+    "p": 0.529,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1253
+    "p": 0.1253,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261229-derby-sheffieldunited": {
   "id": "20261229-derby-sheffieldunited",
@@ -118062,26 +118104,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4366
+    "p": 0.4366,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7211
+    "p": 0.7211,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5106
+    "p": 0.5106,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5439
+    "p": 0.5439,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1352
+    "p": 0.1352,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261229-middlesbrough-bolton": {
   "id": "20261229-middlesbrough-bolton",
@@ -118101,30 +118148,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6123
+    "p": 0.6123,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8512
+    "p": 0.8512,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5842
+    "p": 0.5842,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5656
+    "p": 0.5656,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1116
+    "p": 0.1116,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8512
+    "p": 0.8512,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-2"
  },
  "20261229-millwall-portsmouth": {
   "id": "20261229-millwall-portsmouth",
@@ -118144,26 +118197,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.397
+    "p": 0.397,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6827
+    "p": 0.6827,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5611
+    "p": 0.5611,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5004
+    "p": 0.5004,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1353
+    "p": 0.1353,
+    "won": false
    }
   },
-  "score": null
+  "score": "4-2"
  },
  "20261229-norwich-charlton": {
   "id": "20261229-norwich-charlton",
@@ -118183,30 +118241,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6002
+    "p": 0.6002,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8413
+    "p": 0.8413,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5306
+    "p": 0.5306,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5175
+    "p": 0.5175,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1146
+    "p": 0.1146,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8413
+    "p": 0.8413,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261229-watford-wolves": {
   "id": "20261229-watford-wolves",
@@ -118226,30 +118290,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.623
+    "p": 0.623,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8277
+    "p": 0.8277,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5558
+    "p": 0.5558,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5202
+    "p": 0.5202,
+    "won": false
    },
    "CS": {
     "sel": "0-1",
-    "p": 0.1112
+    "p": 0.1112,
+    "won": false
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.8277
+    "p": 0.8277,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261229-westbrom-preston": {
   "id": "20261229-westbrom-preston",
@@ -118269,30 +118339,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6684
+    "p": 0.6684,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8706
+    "p": 0.8706,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5581
+    "p": 0.5581,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5101
+    "p": 0.5101,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1186
+    "p": 0.1186,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8706
+    "p": 0.8706,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-6"
  },
  "20261229-everton-mancity": {
   "id": "20261229-everton-mancity",
@@ -118312,30 +118388,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.6051
+    "p": 0.6051,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8295
+    "p": 0.8295,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5676
+    "p": 0.5676,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5547
+    "p": 0.5547,
+    "won": false
    },
    "CS": {
     "sel": "1-2",
-    "p": 0.1066
+    "p": 0.1066,
+    "won": false
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.8295
+    "p": 0.8295,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261229-southampton-westham": {
   "id": "20261229-southampton-westham",
@@ -118355,26 +118437,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3652
+    "p": 0.3652,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.672
+    "p": 0.672,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.528
+    "p": 0.528,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5945
+    "p": 0.5945,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1438
+    "p": 0.1438,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-3"
  },
  "20261230-coventry-brentford": {
   "id": "20261230-coventry-brentford",
@@ -118394,30 +118481,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5096
+    "p": 0.5096,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7643
+    "p": 0.7643,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5883
+    "p": 0.5883,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6076
+    "p": 0.6076,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1168
+    "p": 0.1168,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.814
+    "p": 0.814,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-3"
  },
  "20261230-crystalpalace-bournemouth": {
   "id": "20261230-crystalpalace-bournemouth",
@@ -118437,30 +118530,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5267
+    "p": 0.5267,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7738
+    "p": 0.7738,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.577
+    "p": 0.577,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.585
+    "p": 0.585,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1148
+    "p": 0.1148,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8054
+    "p": 0.8054,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-2"
  },
  "20261230-fulham-arsenal": {
   "id": "20261230-fulham-arsenal",
@@ -118480,30 +118579,36 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5745
+    "p": 0.5745,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8057
+    "p": 0.8057,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.559
+    "p": 0.559,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5578
+    "p": 0.5578,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1088
+    "p": 0.1088,
+    "won": false
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.8057
+    "p": 0.8057,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261230-manunited-sunderland": {
   "id": "20261230-manunited-sunderland",
@@ -118523,30 +118628,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6047
+    "p": 0.6047,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8298
+    "p": 0.8298,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5274
+    "p": 0.5274,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5008
+    "p": 0.5008,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1123
+    "p": 0.1123,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8298
+    "p": 0.8298,
+    "won": true
    }
   },
-  "score": null
+  "score": "2-0"
  },
  "20261230-newcastle-nottmforest": {
   "id": "20261230-newcastle-nottmforest",
@@ -118566,26 +118677,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.439
+    "p": 0.439,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7238
+    "p": 0.7238,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5239
+    "p": 0.5239,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.528
+    "p": 0.528,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1355
+    "p": 0.1355,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261230-astonvilla-liverpool": {
   "id": "20261230-astonvilla-liverpool",
@@ -118605,26 +118721,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4153
+    "p": 0.4153,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6964
+    "p": 0.6964,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5342
+    "p": 0.5342,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5835
+    "p": 0.5835,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1319
+    "p": 0.1319,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-5"
  },
  "20261230-ipswich-chelsea": {
   "id": "20261230-ipswich-chelsea",
@@ -118644,26 +118765,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5362
+    "p": 0.5362,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7826
+    "p": 0.7826,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5656
+    "p": 0.5656,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5733
+    "p": 0.5733,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1153
+    "p": 0.1153,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-4"
  },
  "20261222-spbraga-academicoviseu": {
   "id": "20261222-spbraga-academicoviseu",
@@ -124380,32 +124506,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4477
+    "p": 0.4477,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7012
+    "p": 0.7012,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5065
+    "p": 0.5065,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5294
+    "p": 0.5294,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1205
+    "p": 0.1205,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.4477,
     "odds": 2.49,
-    "edge": 0.1148
+    "edge": 0.1148,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261229-wigan-nottscounty": {
   "id": "20261229-wigan-nottscounty",
@@ -124425,26 +124557,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3468
+    "p": 0.3468,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6546
+    "p": 0.6546,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.581
+    "p": 0.581,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5051
+    "p": 0.5051,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1453
+    "p": 0.1453,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261229-wycombe-stevenage": {
   "id": "20261229-wycombe-stevenage",
@@ -124464,32 +124601,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4362
+    "p": 0.4362,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7201
+    "p": 0.7201,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5439
+    "p": 0.5439,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5127
+    "p": 0.5127,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1349
+    "p": 0.1349,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.2799,
     "odds": 3.99,
-    "edge": 0.1168
+    "edge": 0.1168,
+    "won": false
    }
   },
-  "score": null
+  "score": "4-0"
  },
  "20261229-accrington-rotherham": {
   "id": "20261229-accrington-rotherham",
@@ -124509,26 +124652,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.445
+    "p": 0.445,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7205
+    "p": 0.7205,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5259
+    "p": 0.5259,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5218
+    "p": 0.5218,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.131
+    "p": 0.131,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-3"
  },
  "20261229-colchester-crawleytown": {
   "id": "20261229-colchester-crawleytown",
@@ -124548,32 +124696,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4798
+    "p": 0.4798,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7518
+    "p": 0.7518,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5752
+    "p": 0.5752,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5302
+    "p": 0.5302,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1328
+    "p": 0.1328,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5752,
     "odds": 1.9,
-    "edge": 0.0929
+    "edge": 0.0929,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-0"
  },
  "20261229-crewe-tranmere": {
   "id": "20261229-crewe-tranmere",
@@ -124593,26 +124747,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3949
+    "p": 0.3949,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6744
+    "p": 0.6744,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5463
+    "p": 0.5463,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5951
+    "p": 0.5951,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1304
+    "p": 0.1304,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261229-gillingham-barnet": {
   "id": "20261229-gillingham-barnet",
@@ -124632,26 +124791,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4636
+    "p": 0.4636,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7064
+    "p": 0.7064,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5107
+    "p": 0.5107,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5389
+    "p": 0.5389,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1153
+    "p": 0.1153,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-1"
  },
  "20261229-northampton-cheltenham": {
   "id": "20261229-northampton-cheltenham",
@@ -124671,32 +124835,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3917
+    "p": 0.3917,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6813
+    "p": 0.6813,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5629
+    "p": 0.5629,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5013
+    "p": 0.5013,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1372
+    "p": 0.1372,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.3187,
     "odds": 3.62,
-    "edge": 0.1536
+    "edge": 0.1536,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261229-stockport-huddersfield": {
   "id": "20261229-stockport-huddersfield",
@@ -124716,26 +124886,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4808
+    "p": 0.4808,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7826
+    "p": 0.7826,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.512
+    "p": 0.512,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5433
+    "p": 0.5433,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1435
+    "p": 0.1435,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261229-portvale-bristolrvs": {
   "id": "20261229-portvale-bristolrvs",
@@ -124755,36 +124930,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6331
+    "p": 0.6331,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8449
+    "p": 0.8449,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5235
+    "p": 0.5235,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5167
+    "p": 0.5167,
+    "won": true
    },
    "CS": {
     "sel": "1-0",
-    "p": 0.1214
+    "p": 0.1214,
+    "won": true
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8449
+    "p": 0.8449,
+    "won": true
    },
    "VALUE": {
     "sel": "1",
     "p": 0.6331,
     "odds": 1.79,
-    "edge": 0.1333
+    "edge": 0.1333,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261229-rochdale-salford": {
   "id": "20261229-rochdale-salford",
@@ -124804,32 +124986,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4472
+    "p": 0.4472,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7003
+    "p": 0.7003,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5116
+    "p": 0.5116,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5443
+    "p": 0.5443,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1201
+    "p": 0.1201,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.4884,
     "odds": 2.27,
-    "edge": 0.1087
+    "edge": 0.1087,
+    "won": true
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261229-swindon-exeter": {
   "id": "20261229-swindon-exeter",
@@ -124849,26 +125037,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3738
+    "p": 0.3738,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6594
+    "p": 0.6594,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5645
+    "p": 0.5645,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5021
+    "p": 0.5021,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1352
+    "p": 0.1352,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-1"
  },
  "20261229-walsall-chesterfield": {
   "id": "20261229-walsall-chesterfield",
@@ -124888,32 +125081,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4069
+    "p": 0.4069,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7117
+    "p": 0.7117,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5086
+    "p": 0.5086,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5597
+    "p": 0.5597,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1446
+    "p": 0.1446,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5086,
     "odds": 2.42,
-    "edge": 0.2308
+    "edge": 0.2308,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261229-york-fleetwoodtown": {
   "id": "20261229-york-fleetwoodtown",
@@ -124933,32 +125132,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4182
+    "p": 0.4182,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.696
+    "p": 0.696,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5033
+    "p": 0.5033,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5541
+    "p": 0.5541,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1317
+    "p": 0.1317,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.4967,
     "odds": 2.28,
-    "edge": 0.1324
+    "edge": 0.1324,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261229-grimsby-oldham": {
   "id": "20261229-grimsby-oldham",
@@ -124978,36 +125183,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5579
+    "p": 0.5579,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8206
+    "p": 0.8206,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5055
+    "p": 0.5055,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5117
+    "p": 0.5117,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.125
+    "p": 0.125,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8206
+    "p": 0.8206,
+    "won": true
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5055,
     "odds": 2.28,
-    "edge": 0.1525
+    "edge": 0.1525,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261229-sheffieldweds-mansfield": {
   "id": "20261229-sheffieldweds-mansfield",
@@ -125027,32 +125239,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3975
+    "p": 0.3975,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6814
+    "p": 0.6814,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5118
+    "p": 0.5118,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5453
+    "p": 0.5453,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1349
+    "p": 0.1349,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5118,
     "odds": 2.36,
-    "edge": 0.2078
+    "edge": 0.2078,
+    "won": false
    }
   },
-  "score": null
+  "score": "5-0"
  },
  "20261229-newportcounty-shrewsbury": {
   "id": "20261229-newportcounty-shrewsbury",
@@ -125072,26 +125290,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5197
+    "p": 0.5197,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7903
+    "p": 0.7903,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5058
+    "p": 0.5058,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5227
+    "p": 0.5227,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1287
+    "p": 0.1287,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261229-leytonorient-leicester": {
   "id": "20261229-leytonorient-leicester",
@@ -125111,32 +125334,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3993
+    "p": 0.3993,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6867
+    "p": 0.6867,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.505
+    "p": 0.505,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5628
+    "p": 0.5628,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1361
+    "p": 0.1361,
+    "won": true
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.495,
     "odds": 2.58,
-    "edge": 0.2771
+    "edge": 0.2771,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261229-plymouth-miltonkeynesdons": {
   "id": "20261229-plymouth-miltonkeynesdons",
@@ -125156,32 +125385,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4545
+    "p": 0.4545,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7277
+    "p": 0.7277,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5085
+    "p": 0.5085,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5388
+    "p": 0.5388,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1299
+    "p": 0.1299,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5085,
     "odds": 2.18,
-    "edge": 0.1086
+    "edge": 0.1086,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261229-swansea-qpr": {
   "id": "20261229-swansea-qpr",
@@ -125201,36 +125436,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.5416
+    "p": 0.5416,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8023
+    "p": 0.8023,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5007
+    "p": 0.5007,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5176
+    "p": 0.5176,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.124
+    "p": 0.124,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8023
+    "p": 0.8023,
+    "won": true
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5007,
     "odds": 2.21,
-    "edge": 0.1066
+    "edge": 0.1066,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-2"
  },
  "20261229-afcwimbledon-luton": {
   "id": "20261229-afcwimbledon-luton",
@@ -125250,36 +125492,43 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.6217
+    "p": 0.6217,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8394
+    "p": 0.8394,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5717
+    "p": 0.5717,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5379
+    "p": 0.5379,
+    "won": true
    },
    "CS": {
     "sel": "0-2",
-    "p": 0.1037
+    "p": 0.1037,
+    "won": false
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.8394
+    "p": 0.8394,
+    "won": true
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.4283,
     "odds": 2.46,
-    "edge": 0.0537
+    "edge": 0.0537,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-3"
  },
  "20261229-barnsley-burton": {
   "id": "20261229-barnsley-burton",
@@ -125299,32 +125548,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4247
+    "p": 0.4247,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7213
+    "p": 0.7213,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5162
+    "p": 0.5162,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5455
+    "p": 0.5455,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.141
+    "p": 0.141,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.2787,
     "odds": 4.5,
-    "edge": 0.2543
+    "edge": 0.2543,
+    "won": false
    }
   },
-  "score": null
+  "score": "4-1"
  },
  "20261229-blackpool-bradford": {
   "id": "20261229-blackpool-bradford",
@@ -125344,32 +125599,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.4463
+    "p": 0.4463,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.728
+    "p": 0.728,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5626
+    "p": 0.5626,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5092
+    "p": 0.5092,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1332
+    "p": 0.1332,
+    "won": false
    },
    "VALUE": {
     "sel": "U2.5",
     "p": 0.5626,
     "odds": 1.93,
-    "edge": 0.0859
+    "edge": 0.0859,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-3"
  },
  "20261229-bromley-oxford": {
   "id": "20261229-bromley-oxford",
@@ -125389,26 +125650,31 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.5675
+    "p": 0.5675,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.7912
+    "p": 0.7912,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5465
+    "p": 0.5465,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5376
+    "p": 0.5376,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1059
+    "p": 0.1059,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261229-cambridge-doncaster": {
   "id": "20261229-cambridge-doncaster",
@@ -125428,26 +125694,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4242
+    "p": 0.4242,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7155
+    "p": 0.7155,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5533
+    "p": 0.5533,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5091
+    "p": 0.5091,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1382
+    "p": 0.1382,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261229-reading-peterboro": {
   "id": "20261229-reading-peterboro",
@@ -125467,30 +125738,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.6591
+    "p": 0.6591,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.8704
+    "p": 0.8704,
+    "won": false
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.56
+    "p": 0.56,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5121
+    "p": 0.5121,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1145
+    "p": 0.1145,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.8704
+    "p": 0.8704,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261229-benfica-splisbon": {
   "id": "20261229-benfica-splisbon",
@@ -125510,36 +125787,43 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4976
+    "p": 0.4976,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.7709
+    "p": 0.7709,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.568
+    "p": 0.568,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6008
+    "p": 0.6008,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1265
+    "p": 0.1265,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8037
+    "p": 0.8037,
+    "won": true
    },
    "VALUE": {
     "sel": "X",
     "p": 0.2733,
     "odds": 3.89,
-    "edge": 0.0632
+    "edge": 0.0632,
+    "won": false
    }
   },
-  "score": null
+  "score": "3-1"
  },
  "20261230-kilmarnock-falkirk": {
   "id": "20261230-kilmarnock-falkirk",
@@ -125559,32 +125843,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3856
+    "p": 0.3856,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.6591
+    "p": 0.6591,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5627
+    "p": 0.5627,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6073
+    "p": 0.6073,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1264
+    "p": 0.1264,
+    "won": false
    },
    "VALUE": {
     "sel": "2",
     "p": 0.3409,
     "odds": 3.1,
-    "edge": 0.0568
+    "edge": 0.0568,
+    "won": false
    }
   },
-  "score": null
+  "score": "2-1"
  },
  "20261230-stjohnstone-hearts": {
   "id": "20261230-stjohnstone-hearts",
@@ -125604,36 +125894,43 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.6951
+    "p": 0.6951,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.8581
+    "p": 0.8581,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.7326
+    "p": 0.7326,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.6271
+    "p": 0.6271,
+    "won": false
    },
    "CS": {
     "sel": "1-2",
-    "p": 0.0859
+    "p": 0.0859,
+    "won": false
    },
    "SAFE": {
     "sel": "O1.5",
-    "p": 0.8937
+    "p": 0.8937,
+    "won": false
    },
    "VALUE": {
     "sel": "O2.5",
     "p": 0.7326,
     "odds": 1.49,
-    "edge": 0.0916
+    "edge": 0.0916,
+    "won": false
    }
   },
-  "score": null
+  "score": "0-0"
  },
  "20261230-rangers-dundee": {
   "id": "20261230-rangers-dundee",
@@ -125653,30 +125950,36 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.871
+    "p": 0.871,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.9581
+    "p": 0.9581,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.7243
+    "p": 0.7243,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-N",
-    "p": 0.5373
+    "p": 0.5373,
+    "won": true
    },
    "CS": {
     "sel": "2-0",
-    "p": 0.1184
+    "p": 0.1184,
+    "won": false
    },
    "SAFE": {
     "sel": "1X",
-    "p": 0.9581
+    "p": 0.9581,
+    "won": true
    }
   },
-  "score": null
+  "score": "3-0"
  },
  "20261230-dundeeunited-celtic": {
   "id": "20261230-dundeeunited-celtic",
@@ -125696,36 +125999,43 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.7087
+    "p": 0.7087,
+    "won": true
    },
    "DC": {
     "sel": "X2",
-    "p": 0.894
+    "p": 0.894,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.7158
+    "p": 0.7158,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.613
+    "p": 0.613,
+    "won": true
    },
    "CS": {
     "sel": "1-2",
-    "p": 0.0866
+    "p": 0.0866,
+    "won": true
    },
    "SAFE": {
     "sel": "X2",
-    "p": 0.894
+    "p": 0.894,
+    "won": true
    },
    "VALUE": {
     "sel": "2",
     "p": 0.7087,
     "odds": 1.5,
-    "edge": 0.0631
+    "edge": 0.0631,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-2"
  },
  "20261230-aberdeen-motherwell": {
   "id": "20261230-aberdeen-motherwell",
@@ -125745,26 +126055,31 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.3719
+    "p": 0.3719,
+    "won": false
    },
    "DC": {
     "sel": "1X",
-    "p": 0.649
+    "p": 0.649,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.53
+    "p": 0.53,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5803
+    "p": 0.5803,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1302
+    "p": 0.1302,
+    "won": true
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20261230-hibernian-stmirren": {
   "id": "20261230-hibernian-stmirren",
@@ -125784,32 +126099,38 @@
   "tips": {
    "1X2": {
     "sel": "1",
-    "p": 0.4902
+    "p": 0.4902,
+    "won": true
    },
    "DC": {
     "sel": "1X",
-    "p": 0.767
+    "p": 0.767,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "U2.5",
-    "p": 0.5045
+    "p": 0.5045,
+    "won": true
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5335
+    "p": 0.5335,
+    "won": false
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1316
+    "p": 0.1316,
+    "won": false
    },
    "VALUE": {
     "sel": "X",
     "p": 0.2768,
     "odds": 3.92,
-    "edge": 0.0849
+    "edge": 0.0849,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-0"
  },
  "20261230-estoril-alverca": {
   "id": "20261230-estoril-alverca",
@@ -125829,32 +126150,38 @@
   "tips": {
    "1X2": {
     "sel": "2",
-    "p": 0.3978
+    "p": 0.3978,
+    "won": false
    },
    "DC": {
     "sel": "X2",
-    "p": 0.6693
+    "p": 0.6693,
+    "won": true
    },
    "O/U 2.5": {
     "sel": "O2.5",
-    "p": 0.5043
+    "p": 0.5043,
+    "won": false
    },
    "BTTS": {
     "sel": "BTTS-Y",
-    "p": 0.5519
+    "p": 0.5519,
+    "won": true
    },
    "CS": {
     "sel": "1-1",
-    "p": 0.1288
+    "p": 0.1288,
+    "won": true
    },
    "VALUE": {
     "sel": "2",
     "p": 0.3978,
     "odds": 2.65,
-    "edge": 0.0541
+    "edge": 0.0541,
+    "won": false
    }
   },
-  "score": null
+  "score": "1-1"
  },
  "20270107-manunited-newcastle": {
   "id": "20270107-manunited-newcastle",
@@ -126825,6 +127152,170 @@
    "SAFE": {
     "sel": "O1.5",
     "p": 0.8087
+   }
+  },
+  "score": null
+ },
+ "20270110-nijmegen-cambuur": {
+  "id": "20270110-nijmegen-cambuur",
+  "published": "2026-12-31T13:06:27Z",
+  "version": "20261231T130525Z",
+  "kickoff": "2027-01-10T11:15:00Z",
+  "date": "2027-01-10",
+  "div": "N1",
+  "league": "Eredivisie",
+  "home": "Nijmegen",
+  "away": "Cambuur",
+  "probs": [
+   0.6946,
+   0.1746,
+   0.1307
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.6946
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.8693
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.6576
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5765
+   },
+   "CS": {
+    "sel": "2-1",
+    "p": 0.102
+   },
+   "SAFE": {
+    "sel": "1X",
+    "p": 0.8693
+   }
+  },
+  "score": null
+ },
+ "20270110-simbasc-rsbberkane": {
+  "id": "20270110-simbasc-rsbberkane",
+  "published": "2026-12-31T13:06:27Z",
+  "version": "20261231T130555Z",
+  "kickoff": "2027-01-10T13:00:00Z",
+  "date": "2027-01-10",
+  "div": "caf.champions",
+  "league": "CAF Champions League",
+  "home": "Simba SC",
+  "away": "RSB Berkane",
+  "probs": [
+   0.3664,
+   0.3177,
+   0.3159
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.3664
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6841
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.6004
+   },
+   "BTTS": {
+    "sel": "BTTS-N",
+    "p": 0.5191
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1489
+   }
+  },
+  "score": null
+ },
+ "20270110-asmaniemaunion-crbelouizdad": {
+  "id": "20270110-asmaniemaunion-crbelouizdad",
+  "published": "2026-12-31T13:06:27Z",
+  "version": "20261231T130555Z",
+  "kickoff": "2027-01-10T13:00:00Z",
+  "date": "2027-01-10",
+  "div": "caf.confed",
+  "league": "CAF Confederation Cup",
+  "home": "AS Maniema Union",
+  "away": "CR Belouizdad",
+  "probs": [
+   0.4096,
+   0.2854,
+   0.3051
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.4096
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.6949
+   },
+   "O/U 2.5": {
+    "sel": "U2.5",
+    "p": 0.536
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5231
+   },
+   "CS": {
+    "sel": "1-1",
+    "p": 0.1357
+   }
+  },
+  "score": null
+ },
+ "20270110-associaoblackbulls-ralbamako": {
+  "id": "20270110-associaoblackbulls-ralbamako",
+  "published": "2026-12-31T13:06:27Z",
+  "version": "20261231T130555Z",
+  "kickoff": "2027-01-10T13:00:00Z",
+  "date": "2027-01-10",
+  "div": "caf.confed",
+  "league": "CAF Confederation Cup",
+  "home": "Associa\u00e7\u00e3o Black Bulls",
+  "away": "R\u00e9al Bamako",
+  "probs": [
+   0.5896,
+   0.2096,
+   0.2008
+  ],
+  "tips": {
+   "1X2": {
+    "sel": "1",
+    "p": 0.5896
+   },
+   "DC": {
+    "sel": "1X",
+    "p": 0.7992
+   },
+   "O/U 2.5": {
+    "sel": "O2.5",
+    "p": 0.5778
+   },
+   "BTTS": {
+    "sel": "BTTS-Y",
+    "p": 0.5519
+   },
+   "CS": {
+    "sel": "2-1",
+    "p": 0.0992
+   },
+   "SAFE": {
+    "sel": "O1.5",
+    "p": 0.8001
    }
   },
   "score": null
